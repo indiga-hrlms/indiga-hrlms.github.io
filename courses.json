@@ -14,7 +14,7 @@
     "Mijoz bilan 7 qadam",
     "Ish tartibi"
    ],
-   "duration": "7 dars · taxminan 1,5 soat + hujjatlar va amaliyot (ofisda, 09:00–17:00)",
+   "duration": "7 dars · taxminan 1,5–2 soat + hujjatlar va amaliyot (ofisda, 09:00–17:00)",
    "goal": "Yangi konsultant 1-kun oxirida kompaniyani, o‘z vazifasini, tovarlarni, zona tartibini, mijoz bilan 7 qadamni va ish kuni qoidalarini biladi — 2-kuni zalga tayyor chiqadi.",
    "outcomes": [
     "INDIGA kimligi, mijozi, segmenti va missiyasini aytadi.",
@@ -102,75 +102,75 @@
      ]
     },
     {
-     "q": "Konsultant mijozga qanday munosabatda bo‘ladi?",
+     "q": "Konsultantning bevosita rahbari kim?",
      "o": [
       [
-       "Ortidan ergashib, xarid qilishga undaydi",
+       "Supervayzer",
        0,
        ""
       ],
       [
-       "Yaqin dugonadek: kerak bo‘lganda yonida, bosimsiz",
+       "Filial menejeri",
        1,
-       "Bosimsiz, samimiy, kerak bo‘lganda yonida."
+       "Bevosita rahbar — filial menejeri; smenada supervayzer ko‘rsatmalariga ham amal qilinadi."
       ],
       [
-       "Faqat so‘rasa gapiradi, boshqa vaqt e’tibor bermaydi",
+       "Kassir",
        0,
        ""
       ],
       [
-       "Faqat qimmat tovarni taklif qiladi",
+       "HR menejeri",
        0,
        ""
       ]
      ]
     },
     {
-     "q": "Qaysi biri konsultant vakolati EMAS?",
+     "q": "Konsultant bo‘lish uchun savdo tajribasi shartmi?",
      "o": [
       [
-       "Zonani ombordan to‘ldirish",
+       "Ha, kamida 1 yil",
        0,
        ""
       ],
       [
-       "Narxni o‘zi o‘zgartirish",
+       "Yo‘q, hammasi ishga kirgandan keyin o‘rgatiladi",
        1,
-       "Narx va chegirma — filial menejeri vakolati."
+       "Yo‘riqnoma 1.5: tajriba talab qilinmaydi."
       ],
       [
-       "Mijozga o‘lcham topib berish",
+       "Ha, 6 oy",
        0,
        ""
       ],
       [
-       "Kiyimni joyiga qaytarish",
+       "Faqat kassir tajribasi",
        0,
        ""
       ]
      ]
     },
     {
-     "q": "Kassada savdo boshqa hamkasbingiz nomiga yozildi. Nima qilasiz?",
+     "q": "Ishdan ketmoqchi bo‘lsangiz, necha kun oldin ariza berasiz?",
      "o": [
       [
-       "Kassir bilan bahslashaman",
+       "1 kun",
        0,
        ""
       ],
       [
-       "Shu smenaning o‘zida supervayzerga aytaman",
+       "Kamida 14 kalendar kun",
        1,
-       "Bahslashmaysiz — shu smenada supervayzerga aytasiz."
+       "Yo‘riqnoma 1.8."
       ],
       [
-       "Indamayman",
+       "3 oy",
        0,
        ""
       ],
       [
-       "Ertaga HRga aytaman",
+       "Kerak emas",
        0,
        ""
       ]
@@ -937,8 +937,8 @@
     },
     {
      "id": "a1l2",
-     "title": "Mening lavozimim: konsultant",
-     "min": 12,
+     "title": "Lavozim yo‘riqnomam: bandma-band",
+     "min": 15,
      "screens": [
       [
        {
@@ -946,141 +946,139 @@
         "img": "img/p_ask.jpg",
         "kick": "1-KUN · 2-DARS",
         "title": "Konsultant — mijozning yaqin dugonasi",
-        "text": "Siz sotuvchi emassiz, siz — maslahatchisiz. Mijozning ortidan ergashib yurmaysiz, xarid qilishga undamaysiz. U yordam so‘raganda yoki ikkilanganda yoniga kelib, samimiy maslahat berasiz."
-       },
-       {
-        "t": "tip",
-        "md": "**Sizning vazifangiz bitta gapda:** do‘konga kirgan har bir ayolga **unga mos kiyimni topishga yordam berish** va uni **rozi qilib kuzatib qo‘yish**."
-       }
-      ],
-      [
-       {
-        "t": "text",
-        "md": "## Har kuni nima qilasiz"
-       },
-       {
-        "t": "cards",
-        "cols": 2,
-        "items": [
-         [
-          "☀️",
-          "Smenaga tayyorlanaman",
-          "10 daqiqa oldin kelaman, HRD’da belgilayman, zonamni qabul qilaman."
-         ],
-         [
-          "💬",
-          "Mijozga 7 qadam",
-          "Har bir mijozni kutib olaman, ehtiyojini bilaman, mos kiyim topaman."
-         ],
-         [
-          "✅",
-          "Tekshiraman",
-          "Kiyimning rangi, o‘lchami, narxi va aksiyasini tekshiraman."
-         ],
-         [
-          "🧺",
-          "Zonamni tartiblayman",
-          "Kiyimlarni joyiga qaytaraman, bo‘sh joyni ombordan to‘ldiraman."
-         ],
-         [
-          "📚",
-          "O‘qiyman",
-          "Darslar va testlar — har kuni bir qadam oldinga."
-         ],
-         [
-          "🌙",
-          "Zonani topshiraman",
-          "Smena oxirida tartibli zona va kerakli ma’lumot qoldiraman."
-         ]
-        ]
-       }
-      ],
-      [
-       {
-        "t": "text",
-        "md": "## Bu ishlar konsultantniki EMAS\nBularni qilish taqiqlangan emas, shunchaki **boshqa odamning vakolati**. Mijoz so‘rasa — kerakli odamga yo‘naltirasiz."
-       },
-       {
-        "t": "cards",
-        "cols": 2,
-        "items": [
-         [
-          "🏷",
-          "Narx va chegirma",
-          "Narxni o‘zgartirmaysiz, o‘zingizdan chegirma va’da qilmaysiz. Faqat amaldagi aksiyani aytasiz. → Filial menejeri"
-         ],
-         [
-          "↩️",
-          "Qaytarish va almashtirish",
-          "O‘zingiz qaror chiqarmaysiz. → Kassir"
-         ],
-         [
-          "💵",
-          "Kassa",
-          "Ruxsatsiz kassa hududiga kirmaysiz. → Kassir"
-         ],
-         [
-          "⚠️",
-          "Shikoyat",
-          "Hal bo‘lgan bo‘lsa ham yashirmaysiz. → Supervayzer"
-         ]
-        ]
-       }
-      ],
-      [
-       {
-        "t": "text",
-        "md": "## Kim kimga bo‘ysunadi\nINDIGA’ni **bosh direktor** boshqaradi, kundalik ishga **ijrochi direktor** javob beradi. Do‘konlar **savdo bo‘limi**ga kiradi:"
+        "text": "Lavozim yo‘riqnomasi — sizning ishingiz haqidagi asosiy hujjat: nima qilasiz, nimaga haqlisiz, nima uchun javob berasiz. Bu darsda uni bandma-band, oddiy tilda ko‘rib chiqamiz. Oxirida asl hujjatni o‘qib, imzo qo‘yasiz."
        },
        {
         "t": "steps",
         "items": [
          [
-          "Savdo bo‘limi rahbari",
-          "Ikkala filialning savdosi"
+          "1. Umumiy qoidalar",
+          "Kim rahbaringiz, qanday talablar bor"
          ],
          [
-          "Filial menejeri",
-          "Filialning rahbari: grafik, dam olish kuni, chegirma, nuqsonli tovar"
+          "2. Lavozim maqsadi",
+          "Nima uchun ishlaysiz"
          ],
          [
-          "Supervayzer",
-          "Smenadagi kundalik ish: zona, tovar, mijoz shikoyati"
+          "3. Vazifalar",
+          "Har kuni nima qilasiz va nima taqiqlanadi"
          ],
          [
-          "Konsultant va kassir",
-          "Siz shu yerdasiz 🙂"
+          "4. Huquqlar",
+          "Nimani talab qila olasiz"
+         ],
+         [
+          "5. Javobgarlik",
+          "Nima uchun javob berasiz, nima uchun yo‘q"
+         ],
+         [
+          "6. Hamkorlik",
+          "Kim bilan nima bo‘yicha ishlaysiz"
+         ],
+         [
+          "7. Baholash",
+          "Bonusingiz qanday hisoblanadi"
+         ],
+         [
+          "8–9. Standartlar va imzo",
+          "Qaysi hujjatlar bo‘yicha ishlaysiz"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "t": "text",
+        "md": "## 1-bo‘lim. Umumiy qoidalar\nLavozimingizning rasmiy nomi — **Konsultant (savdo maslahatchisi)**. Siz **savdo bo‘limi**da, o‘zingizga biriktirilgan filialning savdo zalida ishlaysiz."
+       },
+       {
+        "t": "cards",
+        "cols": 2,
+        "items": [
+         [
+          "👩‍💼",
+          "Rahbaringiz",
+          "Bevosita rahbar — filial menejeri. Smena davomida kundalik ish bo‘yicha supervayzer ko‘rsatmalariga ham amal qilasiz."
+         ],
+         [
+          "📄",
+          "Shartnoma",
+          "Yozma mehnat shartnomasi asosida ishlaysiz."
+         ],
+         [
+          "🎓",
+          "Tajriba",
+          "Savdo tajribasi talab qilinmaydi. Kiyimlar, mijoz bilan ishlash va kassa to‘lov tizimi (AZEER) ishga kirgandan keyin o‘rgatiladi."
+         ],
+         [
+          "😊",
+          "Eng muhim talab",
+          "Xushmuomala va samimiy bo‘lish, mijoz bilan bemalol, tortinmasdan gaplasha olish. Uyalish, qo‘pollik, befarqlik — to‘siq."
          ]
         ]
        },
        {
         "t": "tip",
-        "md": "**Qoida:** savolingiz bo‘lsa — avval **supervayzerga**. U hal qila olmasa — filial menejeriga. Ish haqi, hujjat va o‘qish bo‘yicha — **HR menejeriga**."
+        "md": "**Ishga kela olmasangiz:** oldindan ma’lum bo‘lsa, o‘rningizga kim ishlashini filial menejeri belgilaydi; smena davomida zonangizni supervayzer boshqa konsultantga biriktiradi. **Ishdan ketmoqchi bo‘lsangiz** — kamida **14 kalendar kun** oldin yozma ariza berasiz."
        }
       ],
       [
        {
         "t": "text",
-        "md": "## Qaysi savol bilan kimga?\nKartani bosib tekshiring:"
+        "md": "## 2-bo‘lim. Lavozimning asosiy maqsadi"
+       },
+       {
+        "t": "quote",
+        "text": "Mijozga o‘ziga mos kiyimni tez va bemalol tanlashga yordam berish, uni rozi qilib kuzatish va shu orqali filial savdosini oshirish.",
+        "who": "Yo‘riqnoma, 2-bo‘lim"
+       },
+       {
+        "t": "text",
+        "md": "**Bu nimani anglatadi?** Siz mijozga **yaqin dugonasidek** munosabatda bo‘lasiz: uning ortidan ergashib yurmaysiz, har bir qadamini kuzatib turmaysiz, xarid qilishga undamaysiz. Mijoz yordam so‘raganda yoki ikkilanib turganda yoniga kelib, samimiy maslahat berasiz."
+       },
+       {
+        "t": "check",
+        "q": "Mijoz javonlarni o‘zi ko‘rib yuribdi, yordam so‘ramadi. Yo‘riqnoma bo‘yicha nima qilasiz?",
+        "o": [
+         "Ortidan yurib, har bir kiyimni tushuntiraman",
+         "Uzoqroqda turaman; ikkilansa yoki chaqirsa — yoniga boraman",
+         "Unga umuman qaramayman"
+        ],
+        "c": 1,
+        "e": "Yaqin dugonadek: bosim yo‘q, lekin kerak bo‘lganda yonidasiz."
+       }
+      ],
+      [
+       {
+        "t": "text",
+        "md": "## 3-bo‘lim. Vazifalarim\nYo‘riqnomada vazifalar 6 guruhga bo‘lingan. Kartani bosing — ichida nima borligini ko‘rasiz."
        },
        {
         "t": "flip",
         "items": [
          [
-          "Zona, tovar, smenadagi ish",
-          "→ Supervayzer"
+          "☀️ 3.1. Smenaga tayyorgarlik",
+          "Smenadan oldin ish joyida bo‘lish (1-smena — 08:50, 2-smena — 15:50), HRD’da belgilash. Forma va beydjik. Qisqa yig‘ilishda reja va aksiyalarni bilib olish. Zonani qabul qilish: javon, ko‘zgu, kiyinish xonasi, rang va o‘lcham qatori, narx yorlig‘i; kamchilikni supervayzerga aytish."
          ],
          [
-          "Grafik, dam olish kuni, chegirma",
-          "→ Filial menejeri"
+          "💬 3.2. Mijozga xizmat",
+          "Kutib olish, nima izlayotganini bilish, mos kiyim taklif qilish, kiyib ko‘rishga yordam, mos qo‘shimcha taklif qilish, kassagacha kuzatish. Yordamni rad etsa — hurmat qilish. Chegirma so‘rasa — faqat amaldagi aksiyalar. Mijozni talashmaslik."
          ],
          [
-          "Qaytarish, almashtirish, to‘lov",
-          "→ Kassir"
+          "✅ 3.3. Savdo va tovar",
+          "Kiyimning rangi, o‘lchami, narxi va aksiyasini kassadan oldin tekshirish. Savdo nomingizga xato yozilsa — shu smenada supervayzerga aytish. Bo‘sh joyni do‘kon omboridan to‘ldirish."
          ],
          [
-          "Ish haqi, bonus, hujjatlar, o‘qish",
-          "→ HR menejeri"
+          "🧺 3.4. Zona tartibi",
+          "Tozalik va tartib: tur, rang, o‘lcham ketma-ketligi. Kiyib ko‘rilgan kiyimni darhol joyiga qaytarish, kiyinish xonasini tartiblash, tovarni qarovsiz qoldirmaslik. Nuqsonli yoki narxi noto‘g‘ri tovarni ajratib, filial menejeriga aytish."
+         ],
+         [
+          "📚 3.5. O‘qish",
+          "Filial menejeri va HR belgilagan o‘quv mashg‘ulotlarida qatnashish va sinovdan o‘tish. Mana shu kurs ham shunga kiradi."
+         ],
+         [
+          "🌙 3.6. Smena yakuni",
+          "Zonani to‘ldirib, tartibli holda keyingi smenaga yoki supervayzerga topshirish. Ketishni HRD’da belgilash."
          ]
         ]
        }
@@ -1088,60 +1086,314 @@
       [
        {
         "t": "text",
-        "md": "## Bonusingiz qanday hisoblanadi\nSiz sotgan har bir savdo kassada **sizning nomingizga** yoziladi. Bonusingiz — nomingizga yozilgan savdoning **1%**.\n\nShuning uchun mijozni kassaga kuzatganda kassirga ismingizni ayting va savdo to‘g‘ri yozilganini kuzating. Xato yozilsa — bahslashmaysiz, shu smenaning o‘zida supervayzerga aytasiz."
+        "md": "## Konsultantga taqiqlanadi\nYo‘riqnomada 10 ta taqiq bor. Ularni bilsangiz — bilmasdan xato qilmaysiz."
+       },
+       {
+        "t": "cards",
+        "cols": 2,
+        "items": [
+         [
+          "🙈",
+          "Mijozni e’tiborsiz qoldirish",
+          ""
+         ],
+         [
+          "🗣",
+          "To‘planib gaplashish",
+          "Ish vaqtida hamkasblar bilan ishga aloqasiz suhbat"
+         ],
+         [
+          "💵",
+          "Kassa hududiga ruxsatsiz kirish",
+          ""
+         ],
+         [
+          "🏷",
+          "Narx va chegirmani o‘zgartirish",
+          "Tasdiqlanmagan aksiya yoki imtiyozni va’da qilish"
+         ],
+         [
+          "↩️",
+          "Qaytarishni o‘zi hal qilish",
+          "Qaytarish yoki almashtirish haqida qaror chiqarish"
+         ],
+         [
+          "⚠️",
+          "Nuqson va shikoyatni yashirish",
+          "Nuqsonli tovarni aytmay sotuvga qo‘yish"
+         ],
+         [
+          "📵",
+          "Zalda telefon",
+          "O‘yin o‘ynash, video ko‘rish"
+         ],
+         [
+          "🚶",
+          "Ish joyini tashlab ketish",
+          "Smenani rahbar bilan kelishmay almashtirish"
+         ],
+         [
+          "🕐",
+          "HRD’da boshqa uchun belgilash",
+          ""
+         ],
+         [
+          "🔒",
+          "Maxfiy ma’lumotni aytish",
+          "Ish haqi, bonus, savdo hajmi, mijozlar bazasi, narx siyosati, o‘quv materiallari"
+         ]
+        ]
        },
        {
         "t": "check",
-        "q": "Mijoz «menga 10% chegirma qilib bering, doimiy mijozman» dedi. Nima qilasiz?",
+        "q": "Dugonangiz kiyim olmoqchi va «menga o‘zingdan chegirma qilib ber» dedi. Nima qilasiz?",
         "o": [
-         "«Mayli, 10% qilamiz»",
-         "Amaldagi aksiyani aytaman; qo‘shimcha chegirma bo‘yicha filial menejerini chaqiraman",
-         "«Yo‘q, mumkin emas» deb gapni tugataman"
+         "O‘zimdan 10% qilaman",
+         "Faqat amaldagi aksiyani aytaman — chegirmani o‘zim bera olmayman",
+         "Narx yorlig‘ini almashtiraman"
         ],
         "c": 1,
-        "e": "To‘g‘ri. Chegirma — filial menejeri vakolati. Siz muloyim yo‘naltirasiz."
+        "e": "Narx yoki chegirmani o‘zi o‘zgartirish — taqiqlar ro‘yxatida."
+       }
+      ],
+      [
+       {
+        "t": "text",
+        "md": "## 4-bo‘lim. Huquqlarim\nYo‘riqnoma faqat vazifa emas — **huquq** ham beradi.\n\n**O‘zingiz mustaqil hal qilasiz:** mijozga qaysi kiyim, o‘lcham va kiyim jamlanmasini taklif qilishni; kiyib ko‘rishda yordam berish va mos qo‘shimcha taklif qilishni.\n\n**Talab qilishga haqlisiz:**"
+       },
+       {
+        "t": "cards",
+        "cols": 2,
+        "items": [
+         [
+          "ℹ️",
+          "Ma’lumot",
+          "Amaldagi narxlar, aksiyalar va ularning shartlari"
+         ],
+         [
+          "👚",
+          "Ish uchun kerakli narsalar",
+          "Forma, beydjik va zonani to‘ldirish uchun tovar"
+         ],
+         [
+          "🧮",
+          "Hisob-kitobni tushuntirish",
+          "Ish haqi, bonus va ushlanmalar qanday hisoblangani"
+         ],
+         [
+          "✍️",
+          "Yozma tushuntirish",
+          "O‘zingizga nisbatan chora ko‘rilishidan oldin tushuntirish berish imkoniyati"
+         ]
+        ]
+       },
+       {
+        "t": "tip",
+        "md": "Oyligingizda tushunmagan narsa bo‘lsa, so‘rash — bu sizning **huquqingiz**. HR menejeri tushuntirib beradi."
+       }
+      ],
+      [
+       {
+        "t": "text",
+        "md": "## 5-bo‘lim. Javobgarligim\nSiz faqat **o‘z vakolatingiz va nazoratingiz** doirasidagi ish uchun javob berasiz."
+       },
+       {
+        "t": "dd",
+        "lab": [
+         "✓ JAVOB BERAMAN",
+         "✗ JAVOB BERMAYMAN"
+        ],
+        "do": [
+         null,
+         "mijozlar bilan ishlash standartiga rioya; zonamning tartibi; narx va aksiya haqida to‘g‘ri ma’lumot; ish vaqti va forma; filial savdosiga hissam va hamkasblarga yordam."
+        ],
+        "no": [
+         null,
+         "kassa amallari, to‘lov va qaytarish (kassir va bosh kassir vakolati); tovar turlari, yetkazib berish va narx belgilash (ta’minot, ombor va rahbariyat vakolati)."
+        ]
+       },
+       {
+        "t": "tip",
+        "md": "Vazifa bajarilmasa yoki moddiy zarar yetsa — qonunchilik va ichki tartib qoidalari bo‘yicha javob beriladi. **Har qanday choradan oldin sizdan yozma tushuntirish olinadi.**"
        },
        {
         "t": "check",
-        "q": "Mijoz kecha olgan kiyimini almashtirmoqchi. Kim hal qiladi?",
+        "q": "Mijozga kerakli model do‘konga umuman kelmagan. Bunga kim javob beradi?",
         "o": [
-         "Men o‘zim almashtirib beraman",
-         "Kassir; kelishmovchilik bo‘lsa — filial menejeri",
-         "Mijozga «mumkin emas» deyman"
+         "Men — konsultant",
+         "Ta’minot va rahbariyat; men mijozga o‘xshash variant taklif qilaman",
+         "Kassir"
         ],
         "c": 1,
-        "e": "Qaytarish va almashtirish — kassa vakolati."
+        "e": "Tovar turlari va yetkazib berish — konsultant javobgarligi emas."
+       }
+      ],
+      [
+       {
+        "t": "text",
+        "md": "## 6-bo‘lim. Kim bilan nima bo‘yicha ishlayman\nKartani bosing:"
+       },
+       {
+        "t": "flip",
+        "items": [
+         [
+          "Filial menejeri",
+          "Topshiriqlar, ish grafigi, shikoyat va nizolar, intizom"
+         ],
+         [
+          "Supervayzer",
+          "Smenadagi kundalik topshiriqlar, zona, xabar berish"
+         ],
+         [
+          "Kassir",
+          "Mijozni kassaga kuzatib qo‘yish"
+         ],
+         [
+          "Boshqa konsultantlar",
+          "Mijozni topshirish, bir-biriga yordam, filialning umumiy natijasi"
+         ],
+         [
+          "HR menejeri",
+          "Ishga qabul hujjatlari, o‘qish, ish haqi hisob-kitobini tushuntirish"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "t": "text",
+        "md": "## 7-bo‘lim. Ishim qanday baholanadi\nIshingiz **shaxsiy savdo** bo‘yicha baholanadi. Bonus — oy davomida kassa to‘lov tizimida (AZEER) **sizning nomingizga yozilgan savdolar summasining 1%**."
+       },
+       {
+        "t": "big",
+        "n": "1%",
+        "label": "Yo‘riqnomadagi misol: oyiga 200 000 000 so‘mlik savdo → 2 000 000 so‘m bonus"
+       },
+       {
+        "t": "tip",
+        "md": "Shuning uchun har bir savdo **o‘z nomingizga to‘g‘ri yozilishini** kuzatib borasiz. Xato ko‘rsangiz — shu smenada supervayzerga aytasiz. Mijozni talashish yoki boshqaning savdosini o‘z nomiga yozdirish **taqiqlanadi**."
+       },
+       {
+        "t": "check",
+        "q": "Kassada savdo boshqa hamkasbingiz nomiga yozilib ketdi. Nima qilasiz?",
+        "o": [
+         "Kassir bilan bahslashaman",
+         "Shu smenaning o‘zida supervayzerga aytaman",
+         "Indamayman"
+        ],
+        "c": 1,
+        "e": "Yo‘riqnoma 3.3.2: xatoni shu smenada supervayzerga xabar berasiz."
+       }
+      ],
+      [
+       {
+        "t": "text",
+        "md": "## 8–9-bo‘limlar. Standartlar va imzo\nIshni **qanday** bajarish ikki hujjatda yozilgan:"
+       },
+       {
+        "t": "cards",
+        "cols": 2,
+        "items": [
+         [
+          "📘",
+          "Mijozlar bilan ishlash standarti",
+          "Mijoz bilan ishlash bosqichlari — 5-darsdagi 7 qadam"
+         ],
+         [
+          "📕",
+          "Ichki tartib qoidalari",
+          "Ish vaqti, tashqi ko‘rinish, taqiqlar va ularga nisbatan choralar"
+         ]
+        ]
+       },
+       {
+        "t": "text",
+        "md": "Yo‘riqnoma mehnat shartnomangizga **ilova** qilinadi. Ishga qabul qilinganda u bilan **imzo qo‘yib tanishasiz** va bir nusxasini olasiz."
+       },
+       {
+        "t": "tip",
+        "md": "**Hozir:** HRdan konsultant lavozim yo‘riqnomasining qog‘oz nusxasini oling, o‘qing, tushunmagan bandni so‘rang va imzo qo‘ying."
        }
       ]
      ],
      "quiz": [
       {
-       "q": "Konsultant mijozga qanday munosabatda bo‘ladi?",
+       "q": "Konsultantning bevosita rahbari kim?",
        "o": [
         [
-         "Ortidan ergashib, xarid qilishga undaydi",
+         "Supervayzer",
          0,
          ""
         ],
         [
-         "Yaqin dugonadek: kerak bo‘lganda yonida, bosimsiz",
+         "Filial menejeri",
          1,
-         "Bosimsiz, samimiy, kerak bo‘lganda yonida."
+         "Bevosita rahbar — filial menejeri; smenada supervayzer ko‘rsatmalariga ham amal qilinadi."
         ],
         [
-         "Faqat so‘rasa gapiradi, boshqa vaqt e’tibor bermaydi",
+         "Kassir",
          0,
          ""
         ],
         [
-         "Faqat qimmat tovarni taklif qiladi",
+         "HR menejeri",
          0,
          ""
         ]
        ]
       },
       {
-       "q": "Qaysi biri konsultant vakolati EMAS?",
+       "q": "Konsultant bo‘lish uchun savdo tajribasi shartmi?",
+       "o": [
+        [
+         "Ha, kamida 1 yil",
+         0,
+         ""
+        ],
+        [
+         "Yo‘q, hammasi ishga kirgandan keyin o‘rgatiladi",
+         1,
+         "Yo‘riqnoma 1.5: tajriba talab qilinmaydi."
+        ],
+        [
+         "Ha, 6 oy",
+         0,
+         ""
+        ],
+        [
+         "Faqat kassir tajribasi",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Lavozimning asosiy maqsadi qaysi?",
+       "o": [
+        [
+         "Har qanday yo‘l bilan ko‘p sotish",
+         0,
+         ""
+        ],
+        [
+         "Mijozga mos kiyimni tez va bemalol tanlashga yordam berib, rozi qilib kuzatish",
+         1,
+         "Yo‘riqnoma, 2-bo‘lim."
+        ],
+        [
+         "Zalni tozalash",
+         0,
+         ""
+        ],
+        [
+         "Kassada ishlash",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Qaysi biri konsultantga taqiqlanadi?",
        "o": [
         [
          "Zonani ombordan to‘ldirish",
@@ -1149,9 +1401,9 @@
          ""
         ],
         [
-         "Narxni o‘zi o‘zgartirish",
+         "Narx yoki chegirmani o‘zi o‘zgartirish",
          1,
-         "Narx va chegirma — filial menejeri vakolati."
+         "Narx va chegirmani o‘zgartirish — taqiq."
         ],
         [
          "Mijozga o‘lcham topib berish",
@@ -1166,57 +1418,57 @@
        ]
       },
       {
-       "q": "Smenadagi zona va tovar bo‘yicha savolingiz bor. Avval kimga borasiz?",
+       "q": "Konsultant nimani talab qilishga haqli?",
        "o": [
         [
-         "Ijrochi direktor",
-         0,
-         ""
-        ],
-        [
-         "Supervayzer",
+         "Ish haqi va bonus qanday hisoblanganini tushuntirib berishni",
          1,
-         "Smenadagi kundalik ish — supervayzer."
+         "4-bo‘lim: hisob-kitobni tushuntirishni talab qilish huquqi."
         ],
         [
-         "HR menejeri",
+         "Narxlarni o‘zi belgilashni",
          0,
          ""
         ],
         [
-         "Kassir",
+         "Kassaga istagan vaqtda kirishni",
+         0,
+         ""
+        ],
+        [
+         "Smenani o‘zi almashtirishni",
          0,
          ""
         ]
        ]
       },
       {
-       "q": "Ish haqingiz bo‘yicha savol bo‘lsa kimga murojaat qilasiz?",
+       "q": "Konsultant nima uchun javob BERMAYDI?",
        "o": [
         [
-         "Kassirga",
+         "O‘z zonasining tartibi",
          0,
          ""
         ],
         [
-         "HR menejeriga",
+         "Kassa amallari, to‘lov va qaytarish",
          1,
-         "Ish haqi, bonus va hujjatlar — HR menejeri."
+         "Kassa amallari — kassir va bosh kassir vakolati."
         ],
         [
-         "Hamkasbimga",
+         "Narx haqida to‘g‘ri ma’lumot berish",
          0,
          ""
         ],
         [
-         "Mijozga",
+         "Ish vaqti va forma",
          0,
          ""
         ]
        ]
       },
       {
-       "q": "Bonusingiz qanday hisoblanadi?",
+       "q": "Bonus qanday hisoblanadi?",
        "o": [
         [
          "Har kuni bir xil summa",
@@ -1224,9 +1476,9 @@
          ""
         ],
         [
-         "Nomingizga yozilgan savdoning 1%",
+         "Nomingizga yozilgan savdolar summasining 1%",
          1,
-         "Bonus — nomingizga yozilgan savdoning 1%."
+         "7-bo‘lim: shaxsiy savdoning 1%."
         ],
         [
          "Do‘konning umumiy savdosidan",
@@ -1241,25 +1493,25 @@
        ]
       },
       {
-       "q": "Kassada savdo boshqa hamkasbingiz nomiga yozildi. Nima qilasiz?",
+       "q": "Ishdan ketmoqchi bo‘lsangiz, necha kun oldin ariza berasiz?",
        "o": [
         [
-         "Kassir bilan bahslashaman",
+         "1 kun",
          0,
          ""
         ],
         [
-         "Shu smenaning o‘zida supervayzerga aytaman",
+         "Kamida 14 kalendar kun",
          1,
-         "Bahslashmaysiz — shu smenada supervayzerga aytasiz."
+         "Yo‘riqnoma 1.8."
         ],
         [
-         "Indamayman",
+         "3 oy",
          0,
          ""
         ],
         [
-         "Ertaga HRga aytaman",
+         "Kerak emas",
          0,
          ""
         ]
@@ -1267,15 +1519,16 @@
       }
      ],
      "task": {
-      "title": "Mening rahbarlarim",
+      "title": "Yo‘riqnomani o‘qib, imzolash",
       "steps": [
-       "Filialingizdagi filial menejeri va supervayzerning ismini bilib oling.",
-       "Ularning raqamini telefoningizga saqlang.",
-       "Konsultant lavozim yo‘riqnomasini o‘qib, imzo qo‘ying."
+       "HRdan konsultant lavozim yo‘riqnomasining qog‘oz nusxasini oling va to‘liq o‘qing.",
+       "Tushunmagan bandni belgilab, HRdan so‘rang.",
+       "Imzo qo‘yib, bir nusxasini oling.",
+       "Filial menejeri va supervayzeringizning ismini bilib, raqamini telefoningizga saqlang."
       ],
-      "evidence": "Chatga yozasiz: «Menejerim — …, supervayzerim — …». Imzolangan yo‘riqnoma HRda."
+      "evidence": "Imzolangan yo‘riqnoma HRda saqlanadi. Chatga yozasiz: «Menejerim — …, supervayzerim — …»."
      },
-     "why": "Nima qilishingiz va nima sizning ishingiz emasligini bilsangiz — xato kam bo‘ladi, ish oson bo‘ladi.",
+     "why": "Yo‘riqnoma — ishingizning asosi. Uni tushunib imzolasangiz, nima qilish, nimaga haqli ekaningiz va nima uchun javob berishingiz aniq bo‘ladi.",
      "situation": "Mijoz qo‘shimcha chegirma so‘rayapti.",
      "rightwrong": [
       [
@@ -1284,12 +1537,13 @@
       ]
      ],
      "assess": [
-      "Vazifa va vakolat chegarasini biladi.",
-      "Qaysi savol bilan kimga borishni biladi.",
-      "Bonus qanday hisoblanishini tushunadi."
+      "Yo‘riqnomaning 9 bo‘limi nima haqidaligini aytadi.",
+      "Vazifa, taqiq, huquq va javobgarlik chegarasini biladi.",
+      "Bonus qanday hisoblanishini tushunadi.",
+      "Yo‘riqnoma imzolangan."
      ],
      "content": [
-      "## Konsultant — mijozning yaqin dugonasi\nSiz sotuvchi emassiz, siz — maslahatchisiz. Mijozning ortidan ergashib yurmaysiz, xarid qilishga undamaysiz. U yordam so‘raganda yoki ikkilanganda yoniga kelib, samimiy maslahat berasiz.\n\n**Sizning vazifangiz bitta gapda:** do‘konga kirgan har bir ayolga **unga mos kiyimni topishga yordam berish** va uni **rozi qilib kuzatib qo‘yish**.\n\n## Har kuni nima qilasiz\n\n- **Smenaga tayyorlanaman** — 10 daqiqa oldin kelaman, HRD’da belgilayman, zonamni qabul qilaman.\n- **Mijozga 7 qadam** — Har bir mijozni kutib olaman, ehtiyojini bilaman, mos kiyim topaman.\n- **Tekshiraman** — Kiyimning rangi, o‘lchami, narxi va aksiyasini tekshiraman.\n- **Zonamni tartiblayman** — Kiyimlarni joyiga qaytaraman, bo‘sh joyni ombordan to‘ldiraman.\n- **O‘qiyman** — Darslar va testlar — har kuni bir qadam oldinga.\n- **Zonani topshiraman** — Smena oxirida tartibli zona va kerakli ma’lumot qoldiraman.\n\n## Bu ishlar konsultantniki EMAS\nBularni qilish taqiqlangan emas, shunchaki **boshqa odamning vakolati**. Mijoz so‘rasa — kerakli odamga yo‘naltirasiz.\n\n- **Narx va chegirma** — Narxni o‘zgartirmaysiz, o‘zingizdan chegirma va’da qilmaysiz. Faqat amaldagi aksiyani aytasiz. → Filial menejeri\n- **Qaytarish va almashtirish** — O‘zingiz qaror chiqarmaysiz. → Kassir\n- **Kassa** — Ruxsatsiz kassa hududiga kirmaysiz. → Kassir\n- **Shikoyat** — Hal bo‘lgan bo‘lsa ham yashirmaysiz. → Supervayzer\n\n## Kim kimga bo‘ysunadi\nINDIGA’ni **bosh direktor** boshqaradi, kundalik ishga **ijrochi direktor** javob beradi. Do‘konlar **savdo bo‘limi**ga kiradi:\n\n- **Savdo bo‘limi rahbari** Ikkala filialning savdosi\n- **Filial menejeri** Filialning rahbari: grafik, dam olish kuni, chegirma, nuqsonli tovar\n- **Supervayzer** Smenadagi kundalik ish: zona, tovar, mijoz shikoyati\n- **Konsultant va kassir** Siz shu yerdasiz 🙂\n\n**Qoida:** savolingiz bo‘lsa — avval **supervayzerga**. U hal qila olmasa — filial menejeriga. Ish haqi, hujjat va o‘qish bo‘yicha — **HR menejeriga**.\n\n## Qaysi savol bilan kimga?\nKartani bosib tekshiring:\n\n- **Zona, tovar, smenadagi ish** — → Supervayzer\n- **Grafik, dam olish kuni, chegirma** — → Filial menejeri\n- **Qaytarish, almashtirish, to‘lov** — → Kassir\n- **Ish haqi, bonus, hujjatlar, o‘qish** — → HR menejeri\n\n## Bonusingiz qanday hisoblanadi\nSiz sotgan har bir savdo kassada **sizning nomingizga** yoziladi. Bonusingiz — nomingizga yozilgan savdoning **1%**.\n\nShuning uchun mijozni kassaga kuzatganda kassirga ismingizni ayting va savdo to‘g‘ri yozilganini kuzating. Xato yozilsa — bahslashmaysiz, shu smenaning o‘zida supervayzerga aytasiz."
+      "## Konsultant — mijozning yaqin dugonasi\nLavozim yo‘riqnomasi — sizning ishingiz haqidagi asosiy hujjat: nima qilasiz, nimaga haqlisiz, nima uchun javob berasiz. Bu darsda uni bandma-band, oddiy tilda ko‘rib chiqamiz. Oxirida asl hujjatni o‘qib, imzo qo‘yasiz.\n\n- **1. Umumiy qoidalar** Kim rahbaringiz, qanday talablar bor\n- **2. Lavozim maqsadi** Nima uchun ishlaysiz\n- **3. Vazifalar** Har kuni nima qilasiz va nima taqiqlanadi\n- **4. Huquqlar** Nimani talab qila olasiz\n- **5. Javobgarlik** Nima uchun javob berasiz, nima uchun yo‘q\n- **6. Hamkorlik** Kim bilan nima bo‘yicha ishlaysiz\n- **7. Baholash** Bonusingiz qanday hisoblanadi\n- **8–9. Standartlar va imzo** Qaysi hujjatlar bo‘yicha ishlaysiz\n\n## 1-bo‘lim. Umumiy qoidalar\nLavozimingizning rasmiy nomi — **Konsultant (savdo maslahatchisi)**. Siz **savdo bo‘limi**da, o‘zingizga biriktirilgan filialning savdo zalida ishlaysiz.\n\n- **Rahbaringiz** — Bevosita rahbar — filial menejeri. Smena davomida kundalik ish bo‘yicha supervayzer ko‘rsatmalariga ham amal qilasiz.\n- **Shartnoma** — Yozma mehnat shartnomasi asosida ishlaysiz.\n- **Tajriba** — Savdo tajribasi talab qilinmaydi. Kiyimlar, mijoz bilan ishlash va kassa to‘lov tizimi (AZEER) ishga kirgandan keyin o‘rgatiladi.\n- **Eng muhim talab** — Xushmuomala va samimiy bo‘lish, mijoz bilan bemalol, tortinmasdan gaplasha olish. Uyalish, qo‘pollik, befarqlik — to‘siq.\n\n**Ishga kela olmasangiz:** oldindan ma’lum bo‘lsa, o‘rningizga kim ishlashini filial menejeri belgilaydi; smena davomida zonangizni supervayzer boshqa konsultantga biriktiradi. **Ishdan ketmoqchi bo‘lsangiz** — kamida **14 kalendar kun** oldin yozma ariza berasiz.\n\n## 2-bo‘lim. Lavozimning asosiy maqsadi\n\n«Mijozga o‘ziga mos kiyimni tez va bemalol tanlashga yordam berish, uni rozi qilib kuzatish va shu orqali filial savdosini oshirish.»\n\n**Bu nimani anglatadi?** Siz mijozga **yaqin dugonasidek** munosabatda bo‘lasiz: uning ortidan ergashib yurmaysiz, har bir qadamini kuzatib turmaysiz, xarid qilishga undamaysiz. Mijoz yordam so‘raganda yoki ikkilanib turganda yoniga kelib, samimiy maslahat berasiz.\n\n## 3-bo‘lim. Vazifalarim\nYo‘riqnomada vazifalar 6 guruhga bo‘lingan. Kartani bosing — ichida nima borligini ko‘rasiz.\n\n- **☀️ 3.1. Smenaga tayyorgarlik** — Smenadan oldin ish joyida bo‘lish (1-smena — 08:50, 2-smena — 15:50), HRD’da belgilash. Forma va beydjik. Qisqa yig‘ilishda reja va aksiyalarni bilib olish. Zonani qabul qilish: javon, ko‘zgu, kiyinish xonasi, rang va o‘lcham qatori, narx yorlig‘i; kamchilikni supervayzerga aytish.\n- **💬 3.2. Mijozga xizmat** — Kutib olish, nima izlayotganini bilish, mos kiyim taklif qilish, kiyib ko‘rishga yordam, mos qo‘shimcha taklif qilish, kassagacha kuzatish. Yordamni rad etsa — hurmat qilish. Chegirma so‘rasa — faqat amaldagi aksiyalar. Mijozni talashmaslik.\n- **✅ 3.3. Savdo va tovar** — Kiyimning rangi, o‘lchami, narxi va aksiyasini kassadan oldin tekshirish. Savdo nomingizga xato yozilsa — shu smenada supervayzerga aytish. Bo‘sh joyni do‘kon omboridan to‘ldirish.\n- **🧺 3.4. Zona tartibi** — Tozalik va tartib: tur, rang, o‘lcham ketma-ketligi. Kiyib ko‘rilgan kiyimni darhol joyiga qaytarish, kiyinish xonasini tartiblash, tovarni qarovsiz qoldirmaslik. Nuqsonli yoki narxi noto‘g‘ri tovarni ajratib, filial menejeriga aytish.\n- **📚 3.5. O‘qish** — Filial menejeri va HR belgilagan o‘quv mashg‘ulotlarida qatnashish va sinovdan o‘tish. Mana shu kurs ham shunga kiradi.\n- **🌙 3.6. Smena yakuni** — Zonani to‘ldirib, tartibli holda keyingi smenaga yoki supervayzerga topshirish. Ketishni HRD’da belgilash.\n\n## Konsultantga taqiqlanadi\nYo‘riqnomada 10 ta taqiq bor. Ularni bilsangiz — bilmasdan xato qilmaysiz.\n\n- **Mijozni e’tiborsiz qoldirish** — \n- **To‘planib gaplashish** — Ish vaqtida hamkasblar bilan ishga aloqasiz suhbat\n- **Kassa hududiga ruxsatsiz kirish** — \n- **Narx va chegirmani o‘zgartirish** — Tasdiqlanmagan aksiya yoki imtiyozni va’da qilish\n- **Qaytarishni o‘zi hal qilish** — Qaytarish yoki almashtirish haqida qaror chiqarish\n- **Nuqson va shikoyatni yashirish** — Nuqsonli tovarni aytmay sotuvga qo‘yish\n- **Zalda telefon** — O‘yin o‘ynash, video ko‘rish\n- **Ish joyini tashlab ketish** — Smenani rahbar bilan kelishmay almashtirish\n- **HRD’da boshqa uchun belgilash** — \n- **Maxfiy ma’lumotni aytish** — Ish haqi, bonus, savdo hajmi, mijozlar bazasi, narx siyosati, o‘quv materiallari\n\n## 4-bo‘lim. Huquqlarim\nYo‘riqnoma faqat vazifa emas — **huquq** ham beradi.\n\n**O‘zingiz mustaqil hal qilasiz:** mijozga qaysi kiyim, o‘lcham va kiyim jamlanmasini taklif qilishni; kiyib ko‘rishda yordam berish va mos qo‘shimcha taklif qilishni.\n\n**Talab qilishga haqlisiz:**\n\n- **Ma’lumot** — Amaldagi narxlar, aksiyalar va ularning shartlari\n- **Ish uchun kerakli narsalar** — Forma, beydjik va zonani to‘ldirish uchun tovar\n- **Hisob-kitobni tushuntirish** — Ish haqi, bonus va ushlanmalar qanday hisoblangani\n- **Yozma tushuntirish** — O‘zingizga nisbatan chora ko‘rilishidan oldin tushuntirish berish imkoniyati\n\nOyligingizda tushunmagan narsa bo‘lsa, so‘rash — bu sizning **huquqingiz**. HR menejeri tushuntirib beradi.\n\n## 5-bo‘lim. Javobgarligim\nSiz faqat **o‘z vakolatingiz va nazoratingiz** doirasidagi ish uchun javob berasiz.\n\n- ✓ mijozlar bilan ishlash standartiga rioya; zonamning tartibi; narx va aksiya haqida to‘g‘ri ma’lumot; ish vaqti va forma; filial savdosiga hissam va hamkasblarga yordam.\n- ✗ kassa amallari, to‘lov va qaytarish (kassir va bosh kassir vakolati); tovar turlari, yetkazib berish va narx belgilash (ta’minot, ombor va rahbariyat vakolati).\n\nVazifa bajarilmasa yoki moddiy zarar yetsa — qonunchilik va ichki tartib qoidalari bo‘yicha javob beriladi. **Har qanday choradan oldin sizdan yozma tushuntirish olinadi.**\n\n## 6-bo‘lim. Kim bilan nima bo‘yicha ishlayman\nKartani bosing:\n\n- **Filial menejeri** — Topshiriqlar, ish grafigi, shikoyat va nizolar, intizom\n- **Supervayzer** — Smenadagi kundalik topshiriqlar, zona, xabar berish\n- **Kassir** — Mijozni kassaga kuzatib qo‘yish\n- **Boshqa konsultantlar** — Mijozni topshirish, bir-biriga yordam, filialning umumiy natijasi\n- **HR menejeri** — Ishga qabul hujjatlari, o‘qish, ish haqi hisob-kitobini tushuntirish\n\n## 7-bo‘lim. Ishim qanday baholanadi\nIshingiz **shaxsiy savdo** bo‘yicha baholanadi. Bonus — oy davomida kassa to‘lov tizimida (AZEER) **sizning nomingizga yozilgan savdolar summasining 1%**.\n\n**1%** — Yo‘riqnomadagi misol: oyiga 200 000 000 so‘mlik savdo → 2 000 000 so‘m bonus\n\nShuning uchun har bir savdo **o‘z nomingizga to‘g‘ri yozilishini** kuzatib borasiz. Xato ko‘rsangiz — shu smenada supervayzerga aytasiz. Mijozni talashish yoki boshqaning savdosini o‘z nomiga yozdirish **taqiqlanadi**.\n\n## 8–9-bo‘limlar. Standartlar va imzo\nIshni **qanday** bajarish ikki hujjatda yozilgan:\n\n- **Mijozlar bilan ishlash standarti** — Mijoz bilan ishlash bosqichlari — 5-darsdagi 7 qadam\n- **Ichki tartib qoidalari** — Ish vaqti, tashqi ko‘rinish, taqiqlar va ularga nisbatan choralar\n\nYo‘riqnoma mehnat shartnomangizga **ilova** qilinadi. Ishga qabul qilinganda u bilan **imzo qo‘yib tanishasiz** va bir nusxasini olasiz.\n\n**Hozir:** HRdan konsultant lavozim yo‘riqnomasining qog‘oz nusxasini oling, o‘qing, tushunmagan bandni so‘rang va imzo qo‘ying."
      ]
     },
     {
@@ -3085,75 +3339,75 @@
        ]
       },
       {
-       "q": "Konsultant mijozga qanday munosabatda bo‘ladi?",
+       "q": "Konsultantning bevosita rahbari kim?",
        "o": [
         [
-         "Ortidan ergashib, xarid qilishga undaydi",
+         "Supervayzer",
          0,
          ""
         ],
         [
-         "Yaqin dugonadek: kerak bo‘lganda yonida, bosimsiz",
+         "Filial menejeri",
          1,
-         "Bosimsiz, samimiy, kerak bo‘lganda yonida."
+         "Bevosita rahbar — filial menejeri; smenada supervayzer ko‘rsatmalariga ham amal qilinadi."
         ],
         [
-         "Faqat so‘rasa gapiradi, boshqa vaqt e’tibor bermaydi",
+         "Kassir",
          0,
          ""
         ],
         [
-         "Faqat qimmat tovarni taklif qiladi",
+         "HR menejeri",
          0,
          ""
         ]
        ]
       },
       {
-       "q": "Qaysi biri konsultant vakolati EMAS?",
+       "q": "Konsultant bo‘lish uchun savdo tajribasi shartmi?",
        "o": [
         [
-         "Zonani ombordan to‘ldirish",
+         "Ha, kamida 1 yil",
          0,
          ""
         ],
         [
-         "Narxni o‘zi o‘zgartirish",
+         "Yo‘q, hammasi ishga kirgandan keyin o‘rgatiladi",
          1,
-         "Narx va chegirma — filial menejeri vakolati."
+         "Yo‘riqnoma 1.5: tajriba talab qilinmaydi."
         ],
         [
-         "Mijozga o‘lcham topib berish",
+         "Ha, 6 oy",
          0,
          ""
         ],
         [
-         "Kiyimni joyiga qaytarish",
+         "Faqat kassir tajribasi",
          0,
          ""
         ]
        ]
       },
       {
-       "q": "Kassada savdo boshqa hamkasbingiz nomiga yozildi. Nima qilasiz?",
+       "q": "Ishdan ketmoqchi bo‘lsangiz, necha kun oldin ariza berasiz?",
        "o": [
         [
-         "Kassir bilan bahslashaman",
+         "1 kun",
          0,
          ""
         ],
         [
-         "Shu smenaning o‘zida supervayzerga aytaman",
+         "Kamida 14 kalendar kun",
          1,
-         "Bahslashmaysiz — shu smenada supervayzerga aytasiz."
+         "Yo‘riqnoma 1.8."
         ],
         [
-         "Indamayman",
+         "3 oy",
          0,
          ""
         ],
         [
-         "Ertaga HRga aytaman",
+         "Kerak emas",
          0,
          ""
         ]

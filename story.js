@@ -44,7 +44,7 @@ const css=`
 .st-big{display:flex;gap:14px;align-items:center;margin:12px 0;padding:14px;border-radius:18px;background:linear-gradient(135deg,#7A0019,#4E0010);color:#fff}.st-big b{font-size:30px;font-weight:900;color:#F3C9C7;flex:none}.st-big span{font-size:13.5px;line-height:1.45}
 .st-nav{display:flex;gap:10px;margin-top:14px;position:sticky;bottom:8px;z-index:5}
 .st-nav button{flex:1;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
-.st-nav .st-p{background:#fff;color:var(--b);box-shadow:inset 0 0 0 1.5px #ead9d8;flex:0 0 30%}.st-nav .st-nn{background:var(--b);color:#fff;box-shadow:0 6px 18px rgba(122,0,25,.25)}.st-nav .st-nn:disabled{opacity:.45}
+.st-nav .st-p{background:#fff;color:var(--b);box-shadow:inset 0 0 0 1.5px #ead9d8;flex:0 0 30%}.st-nav .st-nn{background:var(--b);color:#fff;box-shadow:0 6px 18px rgba(122,0,25,.25)}.st-nav .st-nn:disabled{background:#c9a0a8;box-shadow:none}
 .st-done{text-align:center;padding:10px 0}.st-done .ic{font-size:44px}
 .st-all .st-card{margin-bottom:14px;box-shadow:none;border:1px solid #f0e3e1}
 `;
@@ -62,7 +62,7 @@ function block(b,key,bi,live){
  if(t=='steps')return `<div class="st-steps">${b.items.map((i,k)=>`<div class="st-step"><div class="st-d">${k+1}</div><div><b>${E(i[0])}</b>${i[1]?`<span>${E(i[1])}</span>`:''}</div></div>`).join('')}</div>`;
  if(t=='flip'){const S=SS();return `<div class="st-flips">${b.items.map((i,k)=>{const id=key+':'+bi+':'+k,on=live&&S.sf[id];return `<button class="st-fl ${on||!live?'st-on':''}" data-stf="${id}"><div class="st-fr"><b>${E(i[0])}</b><small>Bosing →</small></div><div class="st-bk"><b style="display:block;font-size:12px;opacity:.8;margin-bottom:4px">${E(i[0])}</b>${E(i[1])}</div></button>`}).join('')}</div>`}
  if(t=='talk')return `<div class="st-talk">${b.img?`<div class="st-ph"><img src="${E(b.img)}" alt="" loading="lazy"></div>`:''}${b.lines.map(l=>`<div class="st-bub ${l[0]=='Mijoz'?'st-m':'st-k'}"><em>${E(l[0]).toUpperCase()}</em>${E(l[1])}</div>`).join('')}</div>`;
- if(t=='dd')return `<div class="st-dd"><div class="st-y">${b.do[0]?`<img src="${E(b.do[0])}" alt="">`:''}<b>✓ TO‘G‘RI</b>${E(b.do[1])}</div><div class="st-nn">${b.no[0]?`<img src="${E(b.no[0])}" alt="">`:''}<b>✗ NOTO‘G‘RI</b>${E(b.no[1])}</div></div>`;
+ if(t=='dd')return `<div class="st-dd"><div class="st-y">${b.do[0]?`<img src="${E(b.do[0])}" alt="">`:''}<b>${E(b.lab?b.lab[0]:'✓ TO‘G‘RI')}</b>${E(b.do[1])}</div><div class="st-nn">${b.no[0]?`<img src="${E(b.no[0])}" alt="">`:''}<b>${E(b.lab?b.lab[1]:'✗ NOTO‘G‘RI')}</b>${E(b.no[1])}</div></div>`;
  if(t=='quote')return `<div class="st-quote">${E(b.text)}<i>— ${E(b.who)}</i></div>`;
  if(t=='big')return `<div class="st-big"><b>${E(b.n)}</b><span>${E(b.label)}</span></div>`;
  if(t=='check'){const S=SS(),id=key+':'+bi,a=live?S.sq[id]:b.c,done=a!=null;
