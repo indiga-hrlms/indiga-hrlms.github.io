@@ -42,6 +42,20 @@ const css=`
 .st-q .st-ex{font-size:13.5px;margin-top:6px;padding:8px 10px;border-radius:10px}.st-q .st-ex.st-ok{background:#E7F3EC;color:#1d5c3d}.st-q .st-ex.st-no{background:#FBECEA;color:#8e1f19}
 .st-quote{margin:12px 0;padding:30px 18px 18px;border-radius:18px;background:var(--b);color:#fff;font-size:15px;line-height:1.6;position:relative}.st-quote:before{content:"“";position:absolute;top:-10px;left:12px;font-size:64px;color:var(--r);font-family:Georgia,serif}.st-quote i{display:block;font-style:normal;font-size:12px;color:#F3C9C7;margin-top:8px;font-weight:700}
 .st-big{display:flex;gap:14px;align-items:center;margin:12px 0;padding:14px;border-radius:18px;background:linear-gradient(135deg,#7A0019,#4E0010);color:#fff}.st-big b{font-size:30px;font-weight:900;color:#F3C9C7;flex:none}.st-big span{font-size:13.5px;line-height:1.45}
+.st-org{margin:12px 0;display:flex;flex-direction:column;align-items:center}
+.st-on1{width:100%;border-radius:16px;padding:12px 14px;text-align:center;background:var(--b);color:#fff}
+.st-on1 small{display:block;font-size:11px;letter-spacing:.1em;font-weight:800;color:#F3C9C7;text-transform:uppercase}.st-on1 b{display:block;font-size:16px;margin:2px 0}.st-on1 span{font-size:12.5px;opacity:.85}
+.st-on1.st-l{background:#fff;color:var(--t);box-shadow:inset 0 0 0 1.5px #ead9d8}.st-on1.st-l small{color:var(--b)}.st-on1.st-l span{color:var(--m);opacity:1}
+.st-on1.st-me{background:linear-gradient(135deg,#E1A8A6,#F3C9C7);color:#4E0010;box-shadow:0 8px 22px rgba(122,0,25,.18)}.st-on1.st-me small{color:#7A0019}
+.st-oln{width:2px;height:16px;background:#d9bfc0}
+.st-odp{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;border-radius:14px;background:var(--p);width:100%}
+.st-odp i{font-style:normal;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:99px;background:#fff;color:var(--m)}.st-odp i.h{background:var(--b);color:#fff}
+.st-sy{margin:12px 0}.st-syq{background:#FBF7F6;border-radius:18px;padding:14px;margin:10px 0}.st-syq b.q{display:block;font-size:15px;margin-bottom:8px;color:var(--t)}
+.st-syq button{display:block;width:100%;text-align:left;border:1.5px solid #ead9d8;background:#fff;border-radius:12px;padding:11px 13px;margin:6px 0;font:inherit;font-size:14px;cursor:pointer;color:var(--t)}
+.st-syq button.sel{border-color:var(--b);background:var(--p);font-weight:700}
+.st-syr{border-radius:20px;padding:18px;background:linear-gradient(135deg,#7A0019,#4E0010);color:#fff;margin-top:12px}.st-syr small{font-size:11px;letter-spacing:.1em;font-weight:800;color:#F3C9C7}.st-syr h4{font-size:21px;margin:4px 0 8px;color:#fff}.st-syr p{font-size:14px;line-height:1.55;margin:6px 0}
+.st-syb{display:flex;align-items:center;gap:8px;font-size:12.5px;margin:6px 0}.st-syb u{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.18);text-decoration:none;overflow:hidden}.st-syb u i{display:block;height:100%;background:#F3C9C7;border-radius:4px}.st-syb span{width:92px}
+.st-syn{font-size:12.5px;color:var(--m);margin-top:10px;line-height:1.5}
 .st-nav{display:flex;gap:10px;margin-top:14px;position:sticky;bottom:8px;z-index:5}
 .st-nav button{flex:1;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
 .st-nav .st-p{background:#fff;color:var(--b);box-shadow:inset 0 0 0 1.5px #ead9d8;flex:0 0 30%}.st-nav .st-nn{background:var(--b);color:#fff;box-shadow:0 6px 18px rgba(122,0,25,.25)}.st-nav .st-nn:disabled{background:#c9a0a8;box-shadow:none}
@@ -63,13 +77,19 @@ function block(b,key,bi,live){
  if(t=='flip'){const S=SS();return `<div class="st-flips">${b.items.map((i,k)=>{const id=key+':'+bi+':'+k,on=live&&S.sf[id];return `<button class="st-fl ${on||!live?'st-on':''}" data-stf="${id}"><div class="st-fr"><b>${E(i[0])}</b><small>Bosing →</small></div><div class="st-bk"><b style="display:block;font-size:12px;opacity:.8;margin-bottom:4px">${E(i[0])}</b>${E(i[1])}</div></button>`}).join('')}</div>`}
  if(t=='talk')return `<div class="st-talk">${b.img?`<div class="st-ph"><img src="${E(b.img)}" alt="" loading="lazy"></div>`:''}${b.lines.map(l=>`<div class="st-bub ${l[0]=='Mijoz'?'st-m':'st-k'}"><em>${E(l[0]).toUpperCase()}</em>${E(l[1])}</div>`).join('')}</div>`;
  if(t=='dd')return `<div class="st-dd"><div class="st-y">${b.do[0]?`<img src="${E(b.do[0])}" alt="">`:''}<b>${E(b.lab?b.lab[0]:'✓ TO‘G‘RI')}</b>${E(b.do[1])}</div><div class="st-nn">${b.no[0]?`<img src="${E(b.no[0])}" alt="">`:''}<b>${E(b.lab?b.lab[1]:'✗ NOTO‘G‘RI')}</b>${E(b.no[1])}</div></div>`;
+ if(t=='org'){const n=(x,c)=>`<div class="st-on1 ${c}"><small>${E(x[0])}</small><b>${E(x[1])}</b><span>${E(x[2])}</span></div>`,ln='<div class="st-oln"></div>';
+  return `<div class="st-org">${b.top.map(x=>n(x,'')).join(ln)}${ln}<div class="st-odp">${b.deps.map((d,k)=>`<i class="${k==0?'h':''}">${E(d)}</i>`).join('')}</div>${ln}${b.chain.map(x=>n(x,'st-l')).join(ln)}${ln}${n(b.me,'st-me')}</div>`}
+ if(t=='style'){const S=SS();S.sy=S.sy||{};const id=key+':'+bi,A=S.sy[id]=S.sy[id]||{};const n=b.items.length,done=Object.keys(A).length>=n;
+  let res='';if(done||!live){const cnt={};Object.keys(b.keys).forEach(k=>cnt[k]=0);Object.values(A).forEach(k=>cnt[k]++);const ord=Object.keys(cnt).sort((x,y)=>cnt[y]-cnt[x]);const top=b.keys[ord[0]],sec=b.keys[ord[1]];
+   res=live?`<div class="st-syr"><small>SIZNING ISH USLUBINGIZ</small><h4>${E(top[0])}</h4><p>${E(top[1])}</p><p><b>Kuchli tomoningiz:</b> ${E(top[2])}</p><p><b>Yana kuchliroq bo‘lish uchun:</b> ${E(top[3])}</p>${ord.map(k=>`<div class="st-syb"><span>${E(b.keys[k][0])}</span><u><i style="width:${Math.round(cnt[k]/n*100)}%"></i></u>${cnt[k]}/${n}</div>`).join('')}${cnt[ord[1]]?`<p style="opacity:.85">Ikkinchi uslubingiz — ${E(sec[0])}.</p>`:''}</div><div class="st-syn">Bu baho emas va «yaxshi/yomon» degani emas — har bir uslub jamoaga kerak. Natijani HR bilan birga muhokama qilasiz.</div>`:`<div class="st-syn">Uslublar: ${Object.values(b.keys).map(k=>'<b>'+E(k[0])+'</b> — '+E(k[1])).join(' · ')}</div>`}
+  return `<div class="st-sy">${b.items.map((q,qi)=>`<div class="st-syq"><b class="q">${qi+1}. ${E(q.q)}</b>${q.o.map((o,oi)=>`<button data-sty="${id}|${qi}|${o[1]}" class="${live&&A[qi]==o[1]?'sel':''}">${E(o[0])}${live?'':' <span style="color:#9a8f91">→ '+E(b.keys[o[1]][0])+'</span>'}</button>`).join('')}</div>`).join('')}${res}</div>`}
  if(t=='quote')return `<div class="st-quote">${E(b.text)}<i>— ${E(b.who)}</i></div>`;
  if(t=='big')return `<div class="st-big"><b>${E(b.n)}</b><span>${E(b.label)}</span></div>`;
  if(t=='check'){const S=SS(),id=key+':'+bi,a=live?S.sq[id]:b.c,done=a!=null;
   return `<div class="st-q"><div class="st-h">⚡ TEZKOR SAVOL</div><b class="st-qq">${E(b.q)}</b>${b.o.map((o,j)=>`<button data-stq="${id}:${j}" ${done?'disabled':''} class="${done&&j==b.c?'st-ok':done&&j==a?'st-no':''}">${E(o)}</button>`).join('')}${done?`<div class="st-ex ${a==b.c?'st-ok':'st-no'}">${a==b.c?'✓ ':'✗ Unday emas. '}${E(b.e)}</div>`:''}</div>`}
  return '';
 }
-const checksDone=(l,si)=>{const S=SS();return l.screens[si].every((b,bi)=>b.t!='check'||S.sq[l.id+':'+si+':'+bi]!=null)};
+const checksDone=(l,si)=>{const S=SS();S.sy=S.sy||{};return l.screens[si].every((b,bi)=>b.t=='check'?S.sq[l.id+':'+si+':'+bi]!=null:b.t=='style'?Object.keys(S.sy[l.id+':'+si+':'+bi]||{}).length>=b.items.length:true)};
 window.storyView=function(c,l){const S=SS();const n=l.screens.length+(l.quiz&&l.quiz.length?1:0);let i=Math.min(S.sp[l.id]||0,n-1);
  if(S._sl!==l.id){S._sl=l.id;S.qa={};S.qdone=false}
  const bar=Array.from({length:n},(_,k)=>`<i class="${k<=i?'st-on':''}"></i>`).join('');
@@ -80,7 +100,8 @@ window.storyView=function(c,l){const S=SS();const n=l.screens.length+(l.quiz&&l.
   nav=`<div class="st-nav" style="position:static"><button class="st-p" data-stn="-1">← Darsga qaytish</button></div>`}
  return `<div class="st"><div class="st-top"><button class="st-x" data-vc2="${c.id}" title="Kursga qaytish">✕</button><div class="st-bar">${bar}</div><span class="st-n">${i+1}/${n}</span></div><div class="st-card" id="stcard">${body}</div>${nav}</div>`};
 window.storyAll=function(l){return `<div class="st st-all">${l.screens.map((sc,si)=>`<div class="st-card"><div class="st-n" style="margin-bottom:8px">EKRAN ${si+1}/${l.screens.length}</div>${sc.map((b,bi)=>block(b,'hr'+l.id+':'+si,bi,false)).join('')}</div>`).join('')}</div>`};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-stn],[data-stq],[data-stf]');if(!b)return;e.preventDefault();e.stopPropagation();const S=SS(),d=b.dataset;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-stn],[data-stq],[data-stf],[data-sty]');if(!b)return;e.preventDefault();e.stopPropagation();const S=SS(),d=b.dataset;
+ if(d.sty){const p=d.sty.split('|');S.sy=S.sy||{};(S.sy[p[0]]=S.sy[p[0]]||{})[p[1]]=p[2];const y=(document.querySelector('.pbody')||document.scrollingElement).scrollTop;route();const pb=document.querySelector('.pbody')||document.scrollingElement;pb.scrollTop=y;return}
  if(d.stf){S.sf[d.stf]=!S.sf[d.stf];b.classList.toggle('st-on');return}
  if(d.stq){const p=d.stq.split(':');const j=+p.pop();const id=p.join(':');if(S.sq[id]!=null)return;S.sq[id]=j;route();return}
  if(d.stn){const l=__VL[S.vl].l,n=l.screens.length+(l.quiz.length?1:0);let i=(S.sp[l.id]||0)+(+d.stn);
