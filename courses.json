@@ -2543,6 +2543,11 @@
         "md": "## 2-qadam. Tanishtirish va yo‘naltirish"
        },
        {
+        "t": "img",
+        "img": "img/p_welcome.jpg",
+        "cap": "Birinchi marta kelgan mijozga do‘konni qisqa tanishtirasiz."
+       },
+       {
         "t": "talk",
         "img": null,
         "lines": [
@@ -2572,7 +2577,7 @@
        },
        {
         "t": "talk",
-        "img": null,
+        "img": "img/p_talk.jpg",
         "lines": [
          [
           "Konsultant",
@@ -2678,6 +2683,11 @@
         "md": "## 6-qadam. Xaridni yakunlash"
        },
        {
+        "t": "img",
+        "img": "img/p_mirror.jpg",
+        "cap": "Mijoz ko‘zgu oldida — ko‘p qaror shu yerda qabul qilinadi. Siz yonida, lekin bosimsiz."
+       },
+       {
         "t": "talk",
         "img": null,
         "lines": [
@@ -2700,6 +2710,11 @@
        {
         "t": "text",
         "md": "## 7-qadam. Kassaga kuzatish va xayrlashish"
+       },
+       {
+        "t": "img",
+        "img": "img/p_kassa.jpg",
+        "cap": "Kassirga savdoni kimning nomiga yozishni aytasiz — bonusingiz shundan."
        },
        {
         "t": "talk",
