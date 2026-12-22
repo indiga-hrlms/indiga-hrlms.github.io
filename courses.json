@@ -595,11 +595,11 @@
       [
        {
         "t": "text",
-        "md": "## Kim kim: INDIGA tuzilmasi\nHar bir xodimning **bitta bevosita rahbari** bor. Pastdan yuqoriga qarang — siz qayerdasiz va kimga bo‘ysunasiz:"
+        "md": "## Kim kim: INDIGA tuzilmasi\nHar bir xodimning **bitta bevosita rahbari** bor. Zinapoyaga pastdan yuqoriga qarang — siz qayerdasiz va kimga bo‘ysunasiz:"
        },
        {
         "t": "org",
-        "top": [
+        "levels": [
          [
           "Bosh direktor",
           "Sadullayev Nodirjon",
@@ -608,19 +608,8 @@
          [
           "Ijrochi direktor",
           "Kamolov Sherzod",
-          "Kundalik ishlarga javob beradi; bo‘limlar unga bo‘ysunadi"
-         ]
-        ],
-        "deps": [
-         "Savdo",
-         "Marketing",
-         "HR",
-         "Moliya",
-         "Ta’minot",
-         "Nazorat",
-         "Markaziy ombor"
-        ],
-        "chain": [
+          "Kundalik ishlar va barcha bo‘limlarga javob beradi"
+         ],
          [
           "Savdo bo‘limi rahbari",
           "Yarasheva Salomat",
@@ -629,18 +618,26 @@
          [
           "Filial menejeri",
           "Filialingizda tanishasiz",
-          "Sizning bevosita rahbaringiz"
+          "Bevosita rahbaringiz: grafik, dam olish kuni, chegirma, nuqsonli tovar"
          ],
          [
           "Supervayzer",
           "Filialingizda tanishasiz",
-          "Smenadagi kundalik ish"
+          "Birinchi shu yerga: zona, tovar, smenadagi ish, mijoz shikoyati"
          ]
         ],
         "me": [
          "Konsultant",
          "Siz shu yerdasiz",
          "Yoningizda — kassirlar va boshqa konsultantlar"
+        ],
+        "deps": [
+         "Marketing",
+         "HR",
+         "Moliya",
+         "Ta’minot",
+         "Nazorat",
+         "Markaziy ombor"
         ]
        },
        {
@@ -1138,7 +1135,7 @@
       "5 qadriyatni zaldagi misol bilan tushuntiradi."
      ],
      "content": [
-      "## Xush kelibsiz, INDIGA jamoasiga!\nYangi joyda birinchi kun hamma uchun ham biroz qo‘rqinchli: kim kim, nima qayerda, nimadan boshlash kerak… Bu juda normal. Bugun kechqurun sizda bu savollarning hammasiga javob bo‘ladi, ertaga esa zalga tayyor chiqasiz.\n\n- **Kompaniya** Qayerga keldingiz, kimga sotamiz, missiyamiz\n- **Lavozimim** Konsultant nima qiladi va kimdan so‘raydi\n- **Tovarlarimiz** Nima sotamiz, matolar, obraz yig‘ish\n- **Zal va tartib** Zona, javon, kiyinish xonasi, ombor\n- **Mijoz bilan 7 qadam** Kutib olishdan xayrlashishgacha\n- **Ish kunim** Kelishdan ketishgacha, qoidalar\n- **Ertaga zalga!** Takrorlash va yakuniy test\n\n## INDIGA — bu qanday kompaniya?\n**INDIGA** — Buxorodagi ayollar kiyim do‘konlari tarmog‘i. Biz 2023-yildan buyon ishlaymiz.\n\n- **1-filial · 5-mikrorayon** — Sardoba restorani qarshisida. 2023-yil 18-avgustda ochilgan.\n- **2-filial · Kitoblar olami** — Sahid Zarafshon mehmonxonasi qarshisida. 2024-yil 24-fevralda ochilgan.\n- **Ofis** — Savdo, marketing, HR, moliya, ta’minot va nazorat bo‘limlari — do‘konlar yaxshi ishlashi uchun ishlaydi.\n- **Markaziy ombor** — Tovar avval shu yerga keladi, keyin do‘konlarga jo‘natiladi.\n- **Onlayn savdo** — Biz onlayn ham sotamiz. Telegram, Instagram va YouTube’da o‘z sahifalarimiz bor.\n\n**TOP-1** — 2024-yilda INDIGA Buxorodagi eng hamyonbop do‘kon nominatsiyasida g‘olib bo‘lgan\n\n## Kim kim: INDIGA tuzilmasi\nHar bir xodimning **bitta bevosita rahbari** bor. Pastdan yuqoriga qarang — siz qayerdasiz va kimga bo‘ysunasiz:\n\n- **Bosh direktor** — Sadullayev Nodirjon. Kompaniyani boshqaradi\n- **Ijrochi direktor** — Kamolov Sherzod. Kundalik ishlarga javob beradi; bo‘limlar unga bo‘ysunadi\n- **Savdo bo‘limi rahbari** — Yarasheva Salomat. Ikkala filialning savdosi\n- **Filial menejeri** — Filialingizda tanishasiz. Sizning bevosita rahbaringiz\n- **Supervayzer** — Filialingizda tanishasiz. Smenadagi kundalik ish\n- **Konsultant** — Siz shu yerdasiz. Yoningizda — kassirlar va boshqa konsultantlar\n\n**Qoida:** savolingiz bo‘lsa — avval **supervayzerga**. U hal qila olmasa — **filial menejeriga**. To‘g‘ridan-to‘g‘ri direktorga yozilmaydi. Ish haqi, hujjat va o‘qish bo‘yicha — **HR menejeriga**.\n\n## Biz aslida nima bilan shug‘ullanamiz?\nTashqaridan qaraganda biz kiyim sotamiz. Lekin asosiy ishimiz boshqa: **ayolning kiyim tanlash muammosini oson hal qilish.**\n\nKo‘p ayollarda kiyim tanlashga vaqt kam: «nima kiysam ekan, nimaga mos keladi, menga yarashadimi?». Biz ularga tez, qulay va to‘g‘ri tanlov qilishga yordam beramiz.\n\n## Mijoz bizga nima uchun pul to‘laydi\n\n- **Qulaylik** — Yorug‘ va shinam do‘kon, bosimsiz samimiy maslahat, sifatli kiyim adolatli narxda.\n- **Muammosi hal bo‘ladi** — Tayyor obrazni ko‘radi — tez va oson tanlaydi.\n- **Yorqin taassurot** — Ko‘zguga qarab xursand bo‘ladi, o‘ziga ishonch bilan chiqadi va yana qaytib keladi.\n\n## Mijozimiz kim?\nBizning mijozimiz — **zamonaviy va faol ayol**: o‘qiydi, ishlaydi, chiroyli va qulay kiyinishni xohlaydi. Asosan **18–35 yoshli** ayollar va qizlar, zamonaviy kiyinishni yoqtiradigan **40 yoshgacha** ayollar ham.\n\n- **Talaba** — O‘qishga qulay, chiroyli, hamyonbop kiyim izlaydi.\n- **Ishlaydigan ayol** — Ofisga mos, ozoda va zamonaviy obraz kerak.\n- **Oilali ayol** — Amaliy, qulay, har kuni kiysa bo‘ladigan kiyim izlaydi.\n- **Tadbirkor, bloger** — O‘ziga xos, e’tiborni tortadigan modellarni yoqtiradi.\n\n**Segmentimiz — o‘rta segment.** Biz qimmat brend ham, eng arzon bozor ham emasmiz. Biz **sifatli kiyimni adolatli narxda** sotamiz — shinam do‘konda va samimiy xizmat bilan.\n\n## Missiyamiz\nMissiya — kompaniya nima uchun mavjudligi. Bizning missiyamiz:\n\n«Zamonaviy va faol ayollar uchun mos obraz tanlash muammosini oson hal etish; shinam do‘kon muhiti, samimiy xizmat va adolatli narx orqali xaridga qulaylik olib kirish hamda INDIGA xaridorini o‘ziga bo‘lgan ishonch va yorqin taassurot bilan kuzatib qo‘yish.»\n\n**Oddiy so‘z bilan:** ayolga mos kiyimni oson topib beramiz, unga yoqimli xizmat qilamiz va u o‘ziga ishonch bilan, xursand bo‘lib chiqib ketadi. **Maqsadimiz** — har bir mijozni kutganidan ortiq xizmat bilan rozi qilish.\n\n## 5 ta qadriyatimiz\nQadriyat — har kuni qanday ishlashimiz qoidasi. Kartani bosing — zalda bu qanday ko‘rinishini ko‘rasiz.\n\n- **💗 Mijoz roziligi** — Mijoz bugun hech narsa olmasa ham, rozi bo‘lib chiqadi. «O‘zim ko‘raman» desa — hurmat qilib, uzoqroqda tayyor turasiz.\n- **🤝 Halollik** — Yarashmagan kiyimni «yarashdi» demaysiz. Yo‘q aksiyani va’da qilmaysiz. Xatoni yashirmaysiz.\n- **👭 Jamoaviylik** — Band hamkasbning mijoziga yordam berasiz. Mijozni talashmaysiz.\n- **⚡ Tezlik** — Mijoz kirishi bilan salom berasiz, o‘lchamni tez topasiz — mijoz kutib qolmaydi.\n- **🎯 Mas’uliyat** — Zonangiz rahbarsiz ham tartibli. Nuqsonli tovarni ko‘rsangiz — aytasiz.\n\n## Siz qanday ishlaysiz?\nEndi bilim emas — **o‘zingiz** haqingizda. 6 ta vaziyat. Bu yerda **noto‘g‘ri javob yo‘q**: uchala javob ham to‘g‘ri. Shunchaki o‘zingizga eng yaqinini tanlang — o‘ylab o‘tirmang, birinchi kelgan javob eng rosti.\n\n- Do‘konga bir vaqtda 3 ta mijoz kirdi, siz yolg‘izsiz. Birinchi nima qilasiz?\n- Smena boshlanishiga 10 daqiqa bor. Vaqtni nimaga sarflaysiz?\n- Mijoz uzoq tanlayapti, qaror qilolmayapti. Siz…\n- Yangi narsani qanday o‘rganasiz?\n- Kun oxirida nimadan ko‘proq xursand bo‘lasiz?\n- Hamkasbingiz xato qildi (narxni noto‘g‘ri aytdi). Siz…"
+      "## Xush kelibsiz, INDIGA jamoasiga!\nYangi joyda birinchi kun hamma uchun ham biroz qo‘rqinchli: kim kim, nima qayerda, nimadan boshlash kerak… Bu juda normal. Bugun kechqurun sizda bu savollarning hammasiga javob bo‘ladi, ertaga esa zalga tayyor chiqasiz.\n\n- **Kompaniya** Qayerga keldingiz, kimga sotamiz, missiyamiz\n- **Lavozimim** Konsultant nima qiladi va kimdan so‘raydi\n- **Tovarlarimiz** Nima sotamiz, matolar, obraz yig‘ish\n- **Zal va tartib** Zona, javon, kiyinish xonasi, ombor\n- **Mijoz bilan 7 qadam** Kutib olishdan xayrlashishgacha\n- **Ish kunim** Kelishdan ketishgacha, qoidalar\n- **Ertaga zalga!** Takrorlash va yakuniy test\n\n## INDIGA — bu qanday kompaniya?\n**INDIGA** — Buxorodagi ayollar kiyim do‘konlari tarmog‘i. Biz 2023-yildan buyon ishlaymiz.\n\n- **1-filial · 5-mikrorayon** — Sardoba restorani qarshisida. 2023-yil 18-avgustda ochilgan.\n- **2-filial · Kitoblar olami** — Sahid Zarafshon mehmonxonasi qarshisida. 2024-yil 24-fevralda ochilgan.\n- **Ofis** — Savdo, marketing, HR, moliya, ta’minot va nazorat bo‘limlari — do‘konlar yaxshi ishlashi uchun ishlaydi.\n- **Markaziy ombor** — Tovar avval shu yerga keladi, keyin do‘konlarga jo‘natiladi.\n- **Onlayn savdo** — Biz onlayn ham sotamiz. Telegram, Instagram va YouTube’da o‘z sahifalarimiz bor.\n\n**TOP-1** — 2024-yilda INDIGA Buxorodagi eng hamyonbop do‘kon nominatsiyasida g‘olib bo‘lgan\n\n## Kim kim: INDIGA tuzilmasi\nHar bir xodimning **bitta bevosita rahbari** bor. Zinapoyaga pastdan yuqoriga qarang — siz qayerdasiz va kimga bo‘ysunasiz:\n\n- **Bosh direktor** — Sadullayev Nodirjon. Kompaniyani boshqaradi\n- **Ijrochi direktor** — Kamolov Sherzod. Kundalik ishlar va barcha bo‘limlarga javob beradi\n- **Savdo bo‘limi rahbari** — Yarasheva Salomat. Ikkala filialning savdosi\n- **Filial menejeri** — Filialingizda tanishasiz. Bevosita rahbaringiz: grafik, dam olish kuni, chegirma, nuqsonli tovar\n- **Supervayzer** — Filialingizda tanishasiz. Birinchi shu yerga: zona, tovar, smenadagi ish, mijoz shikoyati\n- **Konsultant** — Siz shu yerdasiz. Yoningizda — kassirlar va boshqa konsultantlar\n\n**Qoida:** savolingiz bo‘lsa — avval **supervayzerga**. U hal qila olmasa — **filial menejeriga**. To‘g‘ridan-to‘g‘ri direktorga yozilmaydi. Ish haqi, hujjat va o‘qish bo‘yicha — **HR menejeriga**.\n\n## Biz aslida nima bilan shug‘ullanamiz?\nTashqaridan qaraganda biz kiyim sotamiz. Lekin asosiy ishimiz boshqa: **ayolning kiyim tanlash muammosini oson hal qilish.**\n\nKo‘p ayollarda kiyim tanlashga vaqt kam: «nima kiysam ekan, nimaga mos keladi, menga yarashadimi?». Biz ularga tez, qulay va to‘g‘ri tanlov qilishga yordam beramiz.\n\n## Mijoz bizga nima uchun pul to‘laydi\n\n- **Qulaylik** — Yorug‘ va shinam do‘kon, bosimsiz samimiy maslahat, sifatli kiyim adolatli narxda.\n- **Muammosi hal bo‘ladi** — Tayyor obrazni ko‘radi — tez va oson tanlaydi.\n- **Yorqin taassurot** — Ko‘zguga qarab xursand bo‘ladi, o‘ziga ishonch bilan chiqadi va yana qaytib keladi.\n\n## Mijozimiz kim?\nBizning mijozimiz — **zamonaviy va faol ayol**: o‘qiydi, ishlaydi, chiroyli va qulay kiyinishni xohlaydi. Asosan **18–35 yoshli** ayollar va qizlar, zamonaviy kiyinishni yoqtiradigan **40 yoshgacha** ayollar ham.\n\n- **Talaba** — O‘qishga qulay, chiroyli, hamyonbop kiyim izlaydi.\n- **Ishlaydigan ayol** — Ofisga mos, ozoda va zamonaviy obraz kerak.\n- **Oilali ayol** — Amaliy, qulay, har kuni kiysa bo‘ladigan kiyim izlaydi.\n- **Tadbirkor, bloger** — O‘ziga xos, e’tiborni tortadigan modellarni yoqtiradi.\n\n**Segmentimiz — o‘rta segment.** Biz qimmat brend ham, eng arzon bozor ham emasmiz. Biz **sifatli kiyimni adolatli narxda** sotamiz — shinam do‘konda va samimiy xizmat bilan.\n\n## Missiyamiz\nMissiya — kompaniya nima uchun mavjudligi. Bizning missiyamiz:\n\n«Zamonaviy va faol ayollar uchun mos obraz tanlash muammosini oson hal etish; shinam do‘kon muhiti, samimiy xizmat va adolatli narx orqali xaridga qulaylik olib kirish hamda INDIGA xaridorini o‘ziga bo‘lgan ishonch va yorqin taassurot bilan kuzatib qo‘yish.»\n\n**Oddiy so‘z bilan:** ayolga mos kiyimni oson topib beramiz, unga yoqimli xizmat qilamiz va u o‘ziga ishonch bilan, xursand bo‘lib chiqib ketadi. **Maqsadimiz** — har bir mijozni kutganidan ortiq xizmat bilan rozi qilish.\n\n## 5 ta qadriyatimiz\nQadriyat — har kuni qanday ishlashimiz qoidasi. Kartani bosing — zalda bu qanday ko‘rinishini ko‘rasiz.\n\n- **💗 Mijoz roziligi** — Mijoz bugun hech narsa olmasa ham, rozi bo‘lib chiqadi. «O‘zim ko‘raman» desa — hurmat qilib, uzoqroqda tayyor turasiz.\n- **🤝 Halollik** — Yarashmagan kiyimni «yarashdi» demaysiz. Yo‘q aksiyani va’da qilmaysiz. Xatoni yashirmaysiz.\n- **👭 Jamoaviylik** — Band hamkasbning mijoziga yordam berasiz. Mijozni talashmaysiz.\n- **⚡ Tezlik** — Mijoz kirishi bilan salom berasiz, o‘lchamni tez topasiz — mijoz kutib qolmaydi.\n- **🎯 Mas’uliyat** — Zonangiz rahbarsiz ham tartibli. Nuqsonli tovarni ko‘rsangiz — aytasiz.\n\n## Siz qanday ishlaysiz?\nEndi bilim emas — **o‘zingiz** haqingizda. 6 ta vaziyat. Bu yerda **noto‘g‘ri javob yo‘q**: uchala javob ham to‘g‘ri. Shunchaki o‘zingizga eng yaqinini tanlang — o‘ylab o‘tirmang, birinchi kelgan javob eng rosti.\n\n- Do‘konga bir vaqtda 3 ta mijoz kirdi, siz yolg‘izsiz. Birinchi nima qilasiz?\n- Smena boshlanishiga 10 daqiqa bor. Vaqtni nimaga sarflaysiz?\n- Mijoz uzoq tanlayapti, qaror qilolmayapti. Siz…\n- Yangi narsani qanday o‘rganasiz?\n- Kun oxirida nimadan ko‘proq xursand bo‘lasiz?\n- Hamkasbingiz xato qildi (narxni noto‘g‘ri aytdi). Siz…"
      ]
     },
     {
