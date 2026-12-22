@@ -809,7 +809,7 @@ async function saveExtra(){try{await api('/api/progress',{method:'PUT',body:{pro
 function initExtra(){const m=me();if(!S.ack)S.ack=Object.assign({},m.ack||{});if(!S.cr)S.cr=Object.assign({},m.cr||{})}
 /* e'lon */
 let ANN=null;async function loadAnn(){try{ANN=await api('/api/announce')}catch(e){ANN={t:''}}if(app.classList.contains('on'))route()}
-function annBanner(){if(ANN===null){loadAnn();ANN={t:''}}const t=(ANN&&ANN.t)||'';const e=me();return `<div class="xann"><span class="xannt">${ic('flag',14)} E'LON VA YANGILIKLAR</span><b>${t?esc(t.split('\n')[0]):`Xush kelibsiz, ${esc((e.n||'').split(' ')[0])}!`}</b><p>${t?esc(t.split('\n').slice(1).join(' ')):'Bu yerda HR bo\'limining e\'lonlari, yangi kurslar va kompaniya yangiliklari chiqadi.'}</p></div>`}
+function annBanner(){if(window.newsBanner&&window.__NEWS&&window.__NEWS.length)return newsBanner();if(ANN===null){loadAnn();ANN={t:''}}const t=(ANN&&ANN.t)||'';const e=me();return `<div class="xann"><span class="xannt">${ic('flag',14)} E'LON VA YANGILIKLAR</span><b>${t?esc(t.split('\n')[0]):`Xush kelibsiz, ${esc((e.n||'').split(' ')[0])}!`}</b><p>${t?esc(t.split('\n').slice(1).join(' ')):'Bu yerda HR bo\'limining e\'lonlari, yangi kurslar va kompaniya yangiliklari chiqadi.'}</p></div>`}
 /* kurs holati */
 function cState(c,i){const pr=vcProg(c),op=cOpen(i),started=c.lessons.some(l=>S.lp[l.id]!=null||((S.vs||{})[l.id]||{}).st>0);return pr>=100?'y':!op?'l':started?'j':'b'}
 const CST={y:['Tugallangan','#3F8F6B'],j:['Jarayonda','#2F6FDE'],b:['Boshlanmagan','#C9A35B'],l:['Qulflangan','#9a8f91']};

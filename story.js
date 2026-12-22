@@ -56,6 +56,15 @@ const css=`
 .st-syr{border-radius:20px;padding:18px;background:linear-gradient(135deg,#7A0019,#4E0010);color:#fff;margin-top:12px}.st-syr small{font-size:11px;letter-spacing:.1em;font-weight:800;color:#F3C9C7}.st-syr h4{font-size:21px;margin:4px 0 8px;color:#fff}.st-syr p{font-size:14px;line-height:1.55;margin:6px 0}
 .st-syb{display:flex;align-items:center;gap:8px;font-size:12.5px;margin:6px 0}.st-syb u{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.18);text-decoration:none;overflow:hidden}.st-syb u i{display:block;height:100%;background:#F3C9C7;border-radius:4px}.st-syb span{width:92px}
 .st-syn{font-size:12.5px;color:var(--m);margin-top:10px;line-height:1.5}
+.nw{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -4px 6px;padding:2px 4px 8px;scrollbar-width:none}.nw::-webkit-scrollbar{display:none}
+.nw-c{position:relative;flex:0 0 88%;min-height:190px;border-radius:22px;overflow:hidden;scroll-snap-align:center;display:flex;align-items:flex-end;background:#4E0010;box-shadow:0 10px 26px rgba(122,0,25,.22)}
+.nw-c:only-child{flex-basis:100%}
+.nw-c .bg{position:absolute;inset:-24px;background-size:cover;background-position:center 25%;filter:blur(4px) saturate(1.1);transform:scale(1.08)}
+.nw-c:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(78,0,16,.2),rgba(60,0,14,.82))}
+.nw-c .tx{position:relative;z-index:1;padding:16px 18px;color:#fff}
+.nw-c .tg{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.2);backdrop-filter:blur(4px)}
+.nw-c b{display:block;font-size:19px;line-height:1.25;margin:9px 0 5px}.nw-c p{margin:0;font-size:13.5px;line-height:1.5;opacity:.92}.nw-c em{display:block;font-style:normal;font-size:11.5px;opacity:.7;margin-top:8px}
+.nw-d{display:flex;gap:5px;justify-content:center;margin-bottom:10px}.nw-d i{width:6px;height:6px;border-radius:50%;background:#dcc5c6}.nw-d i:first-child{background:#7A0019;width:16px;border-radius:3px}
 .st-nav{display:flex;gap:10px;margin-top:14px;position:sticky;bottom:8px;z-index:5}
 .st-nav button{flex:1;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
 .st-nav .st-p{background:#fff;color:var(--b);box-shadow:inset 0 0 0 1.5px #ead9d8;flex:0 0 30%}.st-nav .st-nn{background:var(--b);color:#fff;box-shadow:0 6px 18px rgba(122,0,25,.25)}.st-nav .st-nn:disabled{background:#c9a0a8;box-shadow:none}
@@ -108,5 +117,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-stn],[data
   if(i>=l.screens.length&&!l.quiz.length){S.lp[l.id]=100;try{S.xp=(S.xp||0)+20}catch(x){}S.sp[l.id]=0;S.vc=__VL[S.vl].c.id;S.vl=null;location.hash='x-kurs';route();window.toast&&toast('Dars yakunlandi ✓');return}
   S.sp[l.id]=Math.max(0,Math.min(i,n-1));route();const pb=document.querySelector('.pbody');(pb||window).scrollTo(0,0);window.scrollTo(0,0)}
 },true);
+window.newsBanner=function(){const N=window.__NEWS;return `<div class="nw">${N.map(n=>`<div class="nw-c">${n.img?`<div class="bg" style="background-image:url(${E(n.img)})"></div>`:''}<div class="tx"><span class="tg">${E(n.tag||'E‘LON')}</span><b>${E(n.title)}</b><p>${E(n.text)}</p>${n.date?`<em>${E(n.date)}</em>`:''}</div></div>`).join('')}</div>${N.length>1?`<div class="nw-d">${N.map(()=>'<i></i>').join('')}</div>`:''}`};
+fetch('news.json?v='+Date.now()).then(r=>r.json()).then(n=>{window.__NEWS=n;try{route()}catch(e){}}).catch(()=>{});
 (function h(){if(!window.__STORYHOOK||!window.COURSES_REF||!COURSES_REF().length)return setTimeout(h,300);__STORYHOOK()})();
 })();
