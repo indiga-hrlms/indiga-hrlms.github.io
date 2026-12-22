@@ -1,1 +1,1444 @@
-{"version":"2026-12-10","courses":[]}
+{
+ "version": "2026-12-22",
+ "courses": [
+  {
+   "id": "ad1",
+   "code": "A-01",
+   "title": "1-kun. INDIGA bilan tanishuv",
+   "role": "Konsultant",
+   "comp": [
+    "INDIGA haqida bilim",
+    "Qadriyatlar",
+    "Tuzilma va lavozim",
+    "Ichki tartib"
+   ],
+   "duration": "6 dars · taxminan 30 daqiqa + hujjatlar (ofisda, 09:00–17:00)",
+   "goal": "Yangi konsultant 1-kun oxirida qayerga kelganini, kimga bo‘ysunishini, vazifasini, qadriyatlarni va ichki tartib qoidalarini biladi.",
+   "outcomes": [
+    "INDIGA tarixi, tovarlari va mijozlarini aytib beradi.",
+    "5 qadriyatni misol bilan tushuntiradi.",
+    "Kimga qaysi savol bilan murojaat qilishni biladi.",
+    "O‘z vazifasi, bonusi va taqiqlarni biladi.",
+    "Ishga kelish tartibi, HRD va forma qoidalariga amal qiladi.",
+    "Ichki tartib qoidalari va o‘z huquqlarini biladi."
+   ],
+   "trainer": "1-kun ofisda HR bilan o‘tadi; xodim zalga chiqmaydi. Kun boshida hujjatlar (ariza, shartnoma, qoidalar bilan tanishish). Keyin 6 darsni ketma-ket o‘qiydi, har biridan keyin test. Kun oxirida yakuniy test va chatga ovozli hisobot «Bugun nimani bildim».",
+   "exam": [
+    {
+     "q": "INDIGA’ning birinchi filiali qachon ochilgan?",
+     "o": [
+      [
+       "2022-yil 18-avgust",
+       0,
+       ""
+      ],
+      [
+       "2023-yil 18-avgust",
+       1,
+       "Birinchi filial 2023-yil 18-avgustda 5-mikrorayonda ochilgan."
+      ],
+      [
+       "2024-yil 24-fevral",
+       0,
+       ""
+      ],
+      [
+       "2023-yil 1-sentabr",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "INDIGA’ning asosiy tovarlari qayerdan keladi?",
+     "o": [
+      [
+       "Turkiyadan",
+       0,
+       ""
+      ],
+      [
+       "Bishkekdan",
+       0,
+       ""
+      ],
+      [
+       "Xitoydan",
+       1,
+       "Asosiy tovarlar Xitoydan, qo‘shimcha kolleksiyalar Turkiya va Bishkekdan keladi."
+      ],
+      [
+       "Faqat O‘zbekistondan",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "INDIGA’ning asosiy mijozlari kimlar?",
+     "o": [
+      [
+       "18–35 yoshli ayollar va qizlar",
+       1,
+       "Asosiy mijozlar — 18–35 yoshli ayollar va qizlar."
+      ],
+      [
+       "Faqat 40 yoshdan katta ayollar",
+       0,
+       ""
+      ],
+      [
+       "Erkaklar va ayollar",
+       0,
+       ""
+      ],
+      [
+       "Faqat maktab o‘quvchilari",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Quyidagilardan qaysi biri INDIGA qadriyati EMAS?",
+     "o": [
+      [
+       "Halollik",
+       0,
+       ""
+      ],
+      [
+       "Tezlik",
+       0,
+       ""
+      ],
+      [
+       "Eng ko‘p sotish har qanday yo‘l bilan",
+       1,
+       "«Har qanday yo‘l bilan sotish» halollik va mijoz roziligiga zid."
+      ],
+      [
+       "Jamoaviylik",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Mijoz «rahmat, o‘zim ko‘raman» dedi. Qaysi qadriyat bo‘yicha qanday harakat qilasiz?",
+     "o": [
+      [
+       "Mijoz roziligi — hurmat qilib, yaqin atrofda tayyor turaman",
+       1,
+       "Mijozning xohishini hurmat qilish — mijoz roziligi."
+      ],
+      [
+       "Tezlik — tezroq tovar ko‘rsataman",
+       0,
+       ""
+      ],
+      [
+       "Jamoaviylik — hamkasbimni chaqiraman",
+       0,
+       ""
+      ],
+      [
+       "Uning ortidan yuraman, balki fikrini o‘zgartirar",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Kiyim mijozga yarashmadi. Halol konsultant nima deydi?",
+     "o": [
+      [
+       "«Juda yarashdi, oling»",
+       0,
+       ""
+      ],
+      [
+       "«Sizga mana bu model ko‘proq mos keladi, ko‘rib chiqasizmi?»",
+       1,
+       "Halollik: rostini muloyim aytib, mos variant taklif qilish."
+      ],
+      [
+       "Hech narsa demaydi",
+       0,
+       ""
+      ],
+      [
+       "«Bu oxirgisi, tez oling»",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Konsultantning bevosita rahbari kim?",
+     "o": [
+      [
+       "Kassir",
+       0,
+       ""
+      ],
+      [
+       "Filial menejeri",
+       1,
+       "Bevosita rahbar — filial menejeri; smenada supervayzer ko‘rsatmalariga amal qilinadi."
+      ],
+      [
+       "HR menejeri",
+       0,
+       ""
+      ],
+      [
+       "Bosh kassir",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Ish haqingiz qanday hisoblanganini kim tushuntiradi?",
+     "o": [
+      [
+       "Supervayzer",
+       0,
+       ""
+      ],
+      [
+       "Kassir",
+       0,
+       ""
+      ],
+      [
+       "HR menejeri",
+       1,
+       "Ish haqi, bonus va hujjatlar — HR menejeri."
+      ],
+      [
+       "Boshqa konsultant",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Smenadagi zona va tovar bo‘yicha savolingiz bor. Avval kimga borasiz?",
+     "o": [
+      [
+       "Ijrochi direktor",
+       0,
+       ""
+      ],
+      [
+       "Supervayzer",
+       1,
+       "Smenadagi kundalik ish — supervayzer."
+      ],
+      [
+       "HR menejeri",
+       0,
+       ""
+      ],
+      [
+       "Kassir",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Konsultant bonusi qanday hisoblanadi?",
+     "o": [
+      [
+       "Har bir chekka 7 000 so‘m",
+       0,
+       ""
+      ],
+      [
+       "Oy davomida nomiga yozilgan savdoning 1%",
+       1,
+       "Lavozim yo‘riqnomasiga ko‘ra — shaxsiy savdoning 1%."
+      ],
+      [
+       "Mijozlar soniga qarab",
+       0,
+       ""
+      ],
+      [
+       "Bonus yo‘q",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Konsultant mijozga qanday munosabatda bo‘ladi?",
+     "o": [
+      [
+       "Ortidan ergashib, xarid qilishga undaydi",
+       0,
+       ""
+      ],
+      [
+       "Yaqin dugonadek: kerak bo‘lganda yonida, bosimsiz",
+       1,
+       "Yo‘riqnoma: bosimsiz, samimiy, kerak bo‘lganda yonida."
+      ],
+      [
+       "Faqat so‘rasa gapiradi, boshqa vaqt e’tibor bermaydi",
+       0,
+       ""
+      ],
+      [
+       "Faqat qimmat tovarni taklif qiladi",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Qaysi biri konsultantga MUMKIN EMAS?",
+     "o": [
+      [
+       "Zonani ombordan to‘ldirish",
+       0,
+       ""
+      ],
+      [
+       "Narxni o‘zi o‘zgartirish",
+       1,
+       "Narx va chegirmani konsultant o‘zgartirmaydi."
+      ],
+      [
+       "Mijozga o‘lcham topib berish",
+       0,
+       ""
+      ],
+      [
+       "Kiyimni joyiga qaytarish",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "1-smenada ishga soat nechada kelishingiz kerak?",
+     "o": [
+      [
+       "09:00",
+       0,
+       ""
+      ],
+      [
+       "09:10",
+       0,
+       ""
+      ],
+      [
+       "08:50",
+       1,
+       "Smenadan 10 daqiqa oldin — 08:50."
+      ],
+      [
+       "08:30",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "HRD’da ketishni belgilash esdan chiqsa nima bo‘ladi?",
+     "o": [
+      [
+       "Hech narsa",
+       0,
+       ""
+      ],
+      [
+       "Ish soati hisoblanmay qolishi mumkin — oylikka ta’sir qiladi",
+       1,
+       "Belgilanmagan vaqt ish vaqti hisoblanmaydi."
+      ],
+      [
+       "Avtomatik belgilanadi",
+       0,
+       ""
+      ],
+      [
+       "Ertasi kuni ikki marta belgilayman",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Ertaga dam olmoqchisiz. Smenani kim bilan almashtirasiz?",
+     "o": [
+      [
+       "Istalgan hamkasb bilan kelishaman",
+       0,
+       ""
+      ],
+      [
+       "Filial menejeri bilan kelishaman",
+       1,
+       "Smenani faqat filial menejeri bilan kelishib almashtirish mumkin."
+      ],
+      [
+       "Kassirga aytaman",
+       0,
+       ""
+      ],
+      [
+       "Hech kimga aytmayman",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Avans qaysi sanada beriladi?",
+     "o": [
+      [
+       "5-sanada",
+       0,
+       ""
+      ],
+      [
+       "15-sanada",
+       0,
+       ""
+      ],
+      [
+       "20-sanada",
+       1,
+       "Avans — 20-sanada, oylik — keyingi oyning 5-sanasida."
+      ],
+      [
+       "30-sanada",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Qaysi qoidabuzarlikda shartnoma birinchi martadayoq bekor qilinadi?",
+     "o": [
+      [
+       "Bir marta kechikish",
+       0,
+       ""
+      ],
+      [
+       "Maxfiy ma’lumotni oshkor qilish",
+       1,
+       "Maxfiy ma’lumotni oshkor qilish — jiddiy qoidabuzarlik."
+      ],
+      [
+       "Beydjiksiz kelish",
+       0,
+       ""
+      ],
+      [
+       "Changni artmaslik",
+       0,
+       ""
+      ]
+     ]
+    },
+    {
+     "q": "Sizga chora ko‘rilishidan oldin nima qilinadi?",
+     "o": [
+      [
+       "Hech narsa",
+       0,
+       ""
+      ],
+      [
+       "Sizdan yozma tushuntirish olinadi",
+       1,
+       "Yozma tushuntirish berish — xodimning huquqi."
+      ],
+      [
+       "Darhol jarima yoziladi",
+       0,
+       ""
+      ],
+      [
+       "Faqat og‘zaki aytiladi",
+       0,
+       ""
+      ]
+     ]
+    }
+   ],
+   "practical": [
+    [
+     "INDIGA haqida 1 daqiqalik ovozli hisobot",
+     "HR tinglaydi"
+    ],
+    [
+     "HRD’da birinchi belgi",
+     "HR HRD’da ko‘radi"
+    ],
+    [
+     "Yo‘riqnoma va qoidalar bilan imzo",
+     "HRda saqlanadi"
+    ]
+   ],
+   "pass": [
+    "Har bir dars testidan kamida 70%.",
+    "Yakuniy testdan kamida 70%.",
+    "3 ta amaliy topshiriq bajarilgan."
+   ],
+   "hr_confirm": [
+    "Dress code: pastki kiyim, poyabzal, soch, tirnoq, pardoz.",
+    "Filial menejerlari va supervayzerlar ro‘yxati."
+   ],
+   "lessons": [
+    {
+     "id": "a1l1",
+     "title": "Xush kelibsiz: INDIGA kim?",
+     "min": 5,
+     "why": "Siz qayerga kelganingizni bilsangiz, mijozga ham ishonch bilan gapira olasiz. Mijoz «bu do‘kon qachon ochilgan, tovar qayerdan?» deb so‘raydi — javobni bilish sizni mutaxassis qiladi.",
+     "content": [
+      "## INDIGA haqida\nINDIGA — Buxorodagi ayollar kiyim do‘koni. Biz zamonaviy va sifatli kiyimlarni qulay narxda taklif qilamiz.\n\n**Tarix.** Birinchi filial 2023-yil 18-avgustda 5-mikrorayonda (Sardoba restorani qarshisida) ochilgan. Ikkinchi filial 2024-yil 24-fevralda Kitoblar olami yonida (Sahid Zarafshon mehmonxonasi qarshisida) ochilgan.\n\n**Tovarlarimiz qayerdan.** Asosiy tovarlar Xitoydan, qo‘shimcha kolleksiyalar Turkiya va Bishkekdan keladi. O‘zbekistonda tikilgan sifatli kiyimlar ham bor.\n\n**Mijozlarimiz.** Asosan 18–35 yoshli ayollar va qizlar. Zamonaviy kiyinishni yoqtiradigan 40 yoshgacha bo‘lgan ayollar ham bizning mijozimiz.\n\n**Yutug‘imiz.** 2024-yilda INDIGA Buxorodagi eng hamyonbop do‘kon sifatida top-1 nominatsiyasi g‘olibi bo‘lgan.\n\n**Oliy maqsadimiz.** Har bir mijozga mos kiyim taklif qilish va uni kutganidan ortiq xizmat bilan rozi qilish."
+     ],
+     "situation": "Mijoz kiyimni ko‘rib turib so‘radi: «Sizlar qachondan beri ishlaysizlar? Tovarlaringiz qayerniki?»",
+     "rightwrong": [
+      [
+       "«Biz 2023-yildan beri ishlaymiz, hozir 2 ta filialimiz bor. Asosiy tovarlar Xitoydan, kolleksiyalar Turkiya va Bishkekdan keladi, O‘zbekistonda tikilganlari ham bor.»",
+       "«Bilmayman, men yangiman.»"
+      ]
+     ],
+     "task": {
+      "title": "INDIGA haqida 1 daqiqa",
+      "steps": [
+       "Darsni o‘qing.",
+       "INDIGA haqida 1 daqiqalik ovozli xabar yozing: qachon ochilgan, nechta filial, tovar qayerdan, mijozlarimiz kim, oliy maqsadimiz."
+      ],
+      "evidence": "Ovozli xabarni Telegram chatiga yuborasiz. HR tinglab, «qabul qilindi» yoki «qayta» deydi."
+     },
+     "quiz": [
+      {
+       "q": "INDIGA’ning birinchi filiali qachon ochilgan?",
+       "o": [
+        [
+         "2022-yil 18-avgust",
+         0,
+         ""
+        ],
+        [
+         "2023-yil 18-avgust",
+         1,
+         "Birinchi filial 2023-yil 18-avgustda 5-mikrorayonda ochilgan."
+        ],
+        [
+         "2024-yil 24-fevral",
+         0,
+         ""
+        ],
+        [
+         "2023-yil 1-sentabr",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "INDIGA’ning asosiy tovarlari qayerdan keladi?",
+       "o": [
+        [
+         "Turkiyadan",
+         0,
+         ""
+        ],
+        [
+         "Bishkekdan",
+         0,
+         ""
+        ],
+        [
+         "Xitoydan",
+         1,
+         "Asosiy tovarlar Xitoydan, qo‘shimcha kolleksiyalar Turkiya va Bishkekdan keladi."
+        ],
+        [
+         "Faqat O‘zbekistondan",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "INDIGA’ning asosiy mijozlari kimlar?",
+       "o": [
+        [
+         "18–35 yoshli ayollar va qizlar",
+         1,
+         "Asosiy mijozlar — 18–35 yoshli ayollar va qizlar."
+        ],
+        [
+         "Faqat 40 yoshdan katta ayollar",
+         0,
+         ""
+        ],
+        [
+         "Erkaklar va ayollar",
+         0,
+         ""
+        ],
+        [
+         "Faqat maktab o‘quvchilari",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "2024-yilda INDIGA qaysi nominatsiyada g‘olib bo‘lgan?",
+       "o": [
+        [
+         "Eng katta do‘kon",
+         0,
+         ""
+        ],
+        [
+         "Eng hamyonbop do‘kon",
+         1,
+         "INDIGA 2024-yilda Buxorodagi eng hamyonbop do‘kon deb topilgan."
+        ],
+        [
+         "Eng qadimgi do‘kon",
+         0,
+         ""
+        ],
+        [
+         "Eng yaxshi reklama",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "INDIGA’ning oliy maqsadi qaysi?",
+       "o": [
+        [
+         "Eng arzon kiyim sotish",
+         0,
+         ""
+        ],
+        [
+         "Ko‘p filial ochish",
+         0,
+         ""
+        ],
+        [
+         "Mijozga mos kiyim taklif qilib, kutganidan ortiq xizmat bilan rozi qilish",
+         1,
+         "Biz mijozni kutganidan ortiq xizmat bilan rozi qilishni maqsad qilganmiz."
+        ],
+        [
+         "Faqat brend kiyim sotish",
+         0,
+         ""
+        ]
+       ]
+      }
+     ],
+     "assess": [
+      "1-filial — 18.08.2023, 2-filial — 24.02.2024.",
+      "Tovar: Xitoy (asosiy), Turkiya, Bishkek, O‘zbekiston.",
+      "Maqsad: mijozni kutganidan ortiq xizmat bilan rozi qilish."
+     ]
+    },
+    {
+     "id": "a1l2",
+     "title": "Qadriyatlarimiz",
+     "min": 6,
+     "why": "Qadriyatlar — INDIGA’da har kuni qanday ishlashimizning qoidasi. Ular bo‘yicha sizni hamkasblar ham, rahbarlar ham baholaydi.",
+     "content": [
+      "## 5 ta qadriyat\nQadriyat — bu biz har kuni qanday ishlashimizni belgilaydigan qoida. INDIGA’da 5 ta qadriyat bor:\n\n**1. Mijoz roziligi.** Mijoz do‘kondan rozi bo‘lib chiqishi kerak — hatto bugun hech narsa olmasa ham. To‘g‘ri: mijoz «o‘zim ko‘raman» desa, hurmat qilib uzoqlashish. Noto‘g‘ri: mijozning ortidan ergashib, «oling, oling» deyish.\n\n**2. Halollik.** Biz yolg‘on gapirmaymiz. To‘g‘ri: yarashmagan kiyimni «sizga boshqasi ko‘proq mos keladi» deyish. Noto‘g‘ri: sotish uchun «juda yarashdi» deyish yoki yo‘q aksiyani va’da qilish.\n\n**3. Jamoaviylik.** Biz bir jamoamiz. To‘g‘ri: band hamkasbning mijoziga yordam berish. Noto‘g‘ri: mijozni talashish, boshqaning savdosini o‘z nomiga yozdirish.\n\n**4. Tezlik.** Mijoz kutib qolmasligi kerak. To‘g‘ri: mijoz kirishi bilan salom berish, kerakli o‘lchamni tez topish. Noto‘g‘ri: hamkasb bilan gaplashib, mijozni kuttirish.\n\n**5. Mas’uliyat.** O‘z ishimizga javob beramiz. To‘g‘ri: xatoni yashirmay aytish, zonani tartibda topshirish. Noto‘g‘ri: nuqsonli tovarni aytmasdan javonga qo‘yish."
+     ],
+     "situation": "Mijoz ko‘ylakni kiyib ko‘rdi. Ko‘ylak unga yarashmadi, lekin u «olaymi?» deb so‘rayapti.",
+     "rightwrong": [
+      [
+       "«Sizga mana bu model ko‘proq mos keladi, ko‘rib chiqasizmi?» — halol va muloyim.",
+       "«Juda yarashdi, oling» — sotish uchun yolg‘on."
+      ]
+     ],
+     "task": {
+      "title": "Qadriyat va misol",
+      "steps": [
+       "Har bir qadriyat uchun o‘zingiz ko‘rgan yoki tasavvur qilgan bitta misol yozing.",
+       "5 ta misolni ovozli xabar qilib yuboring."
+      ],
+      "evidence": "Ovozli xabar chatga yuboriladi; HR tinglaydi."
+     },
+     "quiz": [
+      {
+       "q": "Quyidagilardan qaysi biri INDIGA qadriyati EMAS?",
+       "o": [
+        [
+         "Halollik",
+         0,
+         ""
+        ],
+        [
+         "Tezlik",
+         0,
+         ""
+        ],
+        [
+         "Eng ko‘p sotish har qanday yo‘l bilan",
+         1,
+         "«Har qanday yo‘l bilan sotish» halollik va mijoz roziligiga zid."
+        ],
+        [
+         "Jamoaviylik",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Mijoz «rahmat, o‘zim ko‘raman» dedi. Qaysi qadriyat bo‘yicha qanday harakat qilasiz?",
+       "o": [
+        [
+         "Mijoz roziligi — hurmat qilib, yaqin atrofda tayyor turaman",
+         1,
+         "Mijozning xohishini hurmat qilish — mijoz roziligi."
+        ],
+        [
+         "Tezlik — tezroq tovar ko‘rsataman",
+         0,
+         ""
+        ],
+        [
+         "Jamoaviylik — hamkasbimni chaqiraman",
+         0,
+         ""
+        ],
+        [
+         "Uning ortidan yuraman, balki fikrini o‘zgartirar",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Kiyim mijozga yarashmadi. Halol konsultant nima deydi?",
+       "o": [
+        [
+         "«Juda yarashdi, oling»",
+         0,
+         ""
+        ],
+        [
+         "«Sizga mana bu model ko‘proq mos keladi, ko‘rib chiqasizmi?»",
+         1,
+         "Halollik: rostini muloyim aytib, mos variant taklif qilish."
+        ],
+        [
+         "Hech narsa demaydi",
+         0,
+         ""
+        ],
+        [
+         "«Bu oxirgisi, tez oling»",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Hamkasbingiz band, uning zonasiga mijoz keldi. Siz nima qilasiz?",
+       "o": [
+        [
+         "Mijozga yordam beraman — bu jamoaviylik",
+         1,
+         "Jamoaviylik — hamkasbga va mijozga yordam berish."
+        ],
+        [
+         "Hamkasbim bo‘shashini kutaman",
+         0,
+         ""
+        ],
+        [
+         "Bu mening zonam emas, aralashmayman",
+         0,
+         ""
+        ],
+        [
+         "Mijozni boshqa zonaga yuboraman",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Nuqsonli tovarni ko‘rdingiz. Mas’uliyatli harakat qaysi?",
+       "o": [
+        [
+         "Javonga qaytarib qo‘yaman",
+         0,
+         ""
+        ],
+        [
+         "Savdodan ajratib, menejerga aytaman",
+         1,
+         "Mas’uliyat — muammoni yashirmaslik va to‘g‘ri odamga aytish."
+        ],
+        [
+         "Arzonroq narxda sotaman",
+         0,
+         ""
+        ],
+        [
+         "Hech kimga aytmayman",
+         0,
+         ""
+        ]
+       ]
+      }
+     ],
+     "assess": [
+      "Mijoz roziligi · Halollik · Jamoaviylik · Tezlik · Mas’uliyat.",
+      "Har bir qadriyat — ishdagi aniq harakat.",
+      "Yolg‘on va mijoz talashish — qadriyatlarga zid."
+     ]
+    },
+    {
+     "id": "a1l3",
+     "title": "Tuzilma: kim kimga bo‘ysunadi",
+     "min": 4,
+     "why": "Savolingiz bo‘lsa yoki muammo chiqsa, kimga borishni bilsangiz — vaqt yo‘qotmaysiz va masala tez hal bo‘ladi.",
+     "content": [
+      "## INDIGA tuzilmasi\nINDIGA’ni **bosh direktor** boshqaradi. Kundalik ishlarga **ijrochi direktor** javob beradi. Unga bo‘limlar bo‘ysunadi: savdo, marketing, HR, moliya, ta’minot, markaziy ombor.\n\nDo‘konlar **savdo bo‘limi**ga kiradi. Zanjir: savdo bo‘limi rahbari → filial menejeri → supervayzer → konsultant va kassir.\n\n**Kim kimga bo‘ysunadi.** Konsultantning bevosita rahbari — filial menejeri. Smena davomida kundalik ish bo‘yicha supervayzer ko‘rsatmalariga amal qilasiz. Filial menejerlari savdo bo‘limi rahbariga bo‘ysunadi.\n\n**Savol bo‘lsa kimga borasiz:** zona, tovar, smenadagi ish va mijoz shikoyati — supervayzer; grafik, dam olish kuni, chegirma, nuqsonli tovar — filial menejeri; qaytarish, almashtirish, to‘lov — kassir; ish haqi, bonus, hujjatlar, o‘qish — HR menejeri."
+     ],
+     "situation": "Mijozga bergan va’dangiz bo‘yicha (ertaga o‘lcham keladi) savolingiz bor, kimga murojaat qilishni bilmayapsiz.",
+     "rightwrong": [
+      [
+       "Smenadagi ish bo‘yicha — avval supervayzerga, u hal qila olmasa — filial menejeriga.",
+       "To‘g‘ridan-to‘g‘ri ijrochi direktorga yozish."
+      ]
+     ],
+     "task": {
+      "title": "Mening rahbarlarim",
+      "steps": [
+       "Filialingizdagi filial menejeri va supervayzerning ismini bilib oling.",
+       "Ularning telefon raqamini telefoningizga saqlang."
+      ],
+      "evidence": "Chatga yozasiz: «Mening menejerim — …, supervayzerim — …»."
+     },
+     "quiz": [
+      {
+       "q": "Konsultantning bevosita rahbari kim?",
+       "o": [
+        [
+         "Kassir",
+         0,
+         ""
+        ],
+        [
+         "Filial menejeri",
+         1,
+         "Bevosita rahbar — filial menejeri; smenada supervayzer ko‘rsatmalariga amal qilinadi."
+        ],
+        [
+         "HR menejeri",
+         0,
+         ""
+        ],
+        [
+         "Bosh kassir",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Ish haqingiz qanday hisoblanganini kim tushuntiradi?",
+       "o": [
+        [
+         "Supervayzer",
+         0,
+         ""
+        ],
+        [
+         "Kassir",
+         0,
+         ""
+        ],
+        [
+         "HR menejeri",
+         1,
+         "Ish haqi, bonus va hujjatlar — HR menejeri."
+        ],
+        [
+         "Boshqa konsultant",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Smenadagi zona va tovar bo‘yicha savolingiz bor. Avval kimga borasiz?",
+       "o": [
+        [
+         "Ijrochi direktor",
+         0,
+         ""
+        ],
+        [
+         "Supervayzer",
+         1,
+         "Smenadagi kundalik ish — supervayzer."
+        ],
+        [
+         "HR menejeri",
+         0,
+         ""
+        ],
+        [
+         "Kassir",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Do‘konlar qaysi bo‘limga kiradi?",
+       "o": [
+        [
+         "Marketing",
+         0,
+         ""
+        ],
+        [
+         "Savdo bo‘limi",
+         1,
+         "Filiallar savdo bo‘limiga kiradi."
+        ],
+        [
+         "Moliya",
+         0,
+         ""
+        ],
+        [
+         "Ta’minot",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Qaytarish yoki almashtirish bo‘yicha kimga yo‘naltirasiz?",
+       "o": [
+        [
+         "Supervayzer",
+         0,
+         ""
+        ],
+        [
+         "Kassir",
+         1,
+         "Qaytarish va to‘lov — kassir."
+        ],
+        [
+         "HR",
+         0,
+         ""
+        ],
+        [
+         "O‘zim hal qilaman",
+         0,
+         ""
+        ]
+       ]
+      }
+     ],
+     "assess": [
+      "Bevosita rahbar — filial menejeri; smenada — supervayzer.",
+      "Savdo bo‘limi rahbari → filial menejeri → supervayzer → konsultant.",
+      "Ish haqi va hujjatlar — HR menejeri."
+     ]
+    },
+    {
+     "id": "a1l4",
+     "title": "Lavozimim: konsultant",
+     "min": 6,
+     "why": "Nima qilishingiz kerakligini va nima mumkin emasligini aniq bilsangiz — ishingiz oson bo‘ladi, xato kam bo‘ladi.",
+     "content": [
+      "## Konsultant kim?\n**Vazifam.** Mijozga o‘ziga mos kiyimni tez va bemalol tanlashga yordam berish, uni rozi qilib kuzatish va shu orqali filial savdosini oshirish. To‘liq vazifalar konsultant lavozim yo‘riqnomasida yozilgan — siz u bilan imzo qo‘yib tanishasiz.\n\nKonsultant mijozga **yaqin dugonasidek** munosabatda bo‘ladi: ortidan ergashib yurmaydi, xarid qilishga undamaydi; mijoz yordam so‘raganda yoki ikkilanganda yoniga kelib, samimiy maslahat beradi.\n\n**Asosiy vazifalar:** smenaga tayyorgarlik va zonani qabul qilish; mijozga 7 qadam bo‘yicha xizmat; kiyimning rangi, o‘lchami, narxi va aksiyasini tekshirish; zonani tartibda saqlash va ombordan to‘ldirish; o‘qish va testlar; smena oxirida zonani topshirish.\n\n**Natija qanday o‘lchanadi.** Oy davomida nomingizga yozilgan savdolar summasining **1%** i bonus sifatida beriladi. Shuning uchun har bir savdo nomingizga to‘g‘ri yozilishini kuzatasiz.\n\n**Mumkin emas:** mijozni e’tiborsiz qoldirish, bosim qilish; mijoz talashish; ruxsatsiz kassaga kirish; narx yoki chegirmani o‘zi o‘zgartirish; qaytarish haqida o‘zi qaror qilish; nuqsonli tovarni aytmay sotuvga qo‘yish; zalda telefonda o‘ynash; ish joyini ruxsatsiz tashlab ketish; HRD’da boshqa xodim o‘rniga belgilash; maxfiy ma’lumotni (ish haqi, bonus, savdo hajmi, mijozlar, o‘quv materiallari) begonalarga aytish."
+     ],
+     "situation": "Mijoz «menga 10% chegirma qilib bering, doimiy mijozman» dedi.",
+     "rightwrong": [
+      [
+       "Faqat amaldagi aksiyani aytadi; qo‘shimcha chegirma so‘ralsa — filial menejerini chaqiradi.",
+       "«Mayli, 10% qilamiz» — o‘zidan va’da beradi."
+      ]
+     ],
+     "task": {
+      "title": "Yo‘riqnoma bilan tanishuv",
+      "steps": [
+       "Konsultant lavozim yo‘riqnomasini HRdan olib o‘qing.",
+       "Tushunmagan bandni belgilab, HRdan so‘rang.",
+       "Imzo qo‘yib tanishing."
+      ],
+      "evidence": "Imzolangan yo‘riqnoma HRda saqlanadi."
+     },
+     "quiz": [
+      {
+       "q": "Konsultant bonusi qanday hisoblanadi?",
+       "o": [
+        [
+         "Har bir chekka 7 000 so‘m",
+         0,
+         ""
+        ],
+        [
+         "Oy davomida nomiga yozilgan savdoning 1%",
+         1,
+         "Lavozim yo‘riqnomasiga ko‘ra — shaxsiy savdoning 1%."
+        ],
+        [
+         "Mijozlar soniga qarab",
+         0,
+         ""
+        ],
+        [
+         "Bonus yo‘q",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Konsultant mijozga qanday munosabatda bo‘ladi?",
+       "o": [
+        [
+         "Ortidan ergashib, xarid qilishga undaydi",
+         0,
+         ""
+        ],
+        [
+         "Yaqin dugonadek: kerak bo‘lganda yonida, bosimsiz",
+         1,
+         "Yo‘riqnoma: bosimsiz, samimiy, kerak bo‘lganda yonida."
+        ],
+        [
+         "Faqat so‘rasa gapiradi, boshqa vaqt e’tibor bermaydi",
+         0,
+         ""
+        ],
+        [
+         "Faqat qimmat tovarni taklif qiladi",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Qaysi biri konsultantga MUMKIN EMAS?",
+       "o": [
+        [
+         "Zonani ombordan to‘ldirish",
+         0,
+         ""
+        ],
+        [
+         "Narxni o‘zi o‘zgartirish",
+         1,
+         "Narx va chegirmani konsultant o‘zgartirmaydi."
+        ],
+        [
+         "Mijozga o‘lcham topib berish",
+         0,
+         ""
+        ],
+        [
+         "Kiyimni joyiga qaytarish",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Nega har savdo nomingizga to‘g‘ri yozilishini kuzatasiz?",
+       "o": [
+        [
+         "Shunchaki qoida",
+         0,
+         ""
+        ],
+        [
+         "Bonusingiz shundan hisoblanadi",
+         1,
+         "Bonus — nomingizga yozilgan savdoning 1%."
+        ],
+        [
+         "Kassir so‘raydi",
+         0,
+         ""
+        ],
+        [
+         "Kerak emas",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Mijoz kiyimni qaytarmoqchi. Kim hal qiladi?",
+       "o": [
+        [
+         "Konsultant",
+         0,
+         ""
+        ],
+        [
+         "Kassir va bosh kassir",
+         1,
+         "Qaytarish — kassa vakolati."
+        ],
+        [
+         "Supervayzer o‘zi",
+         0,
+         ""
+        ],
+        [
+         "Mijozning o‘zi",
+         0,
+         ""
+        ]
+       ]
+      }
+     ],
+     "assess": [
+      "Vazifa: mijozga mos kiyimni topishga yordam, rozi qilib kuzatish.",
+      "Bonus — nomga yozilgan savdoning 1%.",
+      "Narx, chegirma, qaytarish — konsultant vakolati emas."
+     ]
+    },
+    {
+     "id": "a1l5",
+     "title": "Ishga kelish, HRD va tashqi ko‘rinish",
+     "min": 5,
+     "why": "Vaqtida kelish va HRD’da belgilash — ish haqingiz to‘g‘ri hisoblanishining asosi. Tashqi ko‘rinish — mijoz sizni ko‘rganda INDIGA’ni ko‘radi.",
+     "content": [
+      "## Ishga kelish\n**Smenalar.** 1-smena — 09:00–17:00, 2-smena — 16:00–23:00. Smenadan 10 daqiqa oldin kelasiz: 08:50 yoki 15:50.\n\n**Ish haftasi.** Haftada 6 kun ishlaysiz, 1 kun dam olasiz; dam olish kuni grafik bo‘yicha almashinadi. Grafikni filial menejeri tuzadi. Smenani faqat menejer bilan kelishib almashtirish mumkin.\n\n**HRD.** Kelganingiz va ketganingizni telefoningizdagi HRD dasturida belgilaysiz. Belgilanmagan vaqt ish vaqti hisoblanmaydi va oylikka ta’sir qiladi. Boshqa xodim o‘rniga belgilash taqiqlanadi.\n\n## Tashqi ko‘rinish\nSmena davomida **INDIGA formasi** (bordo ko‘ylak) va **beydjik**da ishlaysiz. Forma toza va dazmollangan bo‘ladi, ko‘rinish ozoda.\n\n*Pastki kiyim, poyabzal, soch, tirnoq va pardoz bo‘yicha batafsil qoidalar dress code tasdiqlangach shu yerga qo‘shiladi.*\n\n**Telefon.** Savdo zalida telefonda o‘ynash va video ko‘rish mumkin emas."
+     ],
+     "situation": "Ertalab avtobus kechikdi, siz 08:55 da yetib kelasiz (smena 09:00, kelish 08:50).",
+     "rightwrong": [
+      [
+       "Avtobusdayoq supervayzerga qo‘ng‘iroq qilib aytadi; kelgach HRD’da belgilaydi.",
+       "Hech kimga aytmay keladi, HRD’ni ham unutadi."
+      ]
+     ],
+     "task": {
+      "title": "HRD’ni o‘rnatish",
+      "steps": [
+       "Telefoningizga HRD dasturini o‘rnating (HR yordam beradi).",
+       "Kelganingizni belgilang.",
+       "Ertangi smena vaqtingizni yozib oling."
+      ],
+      "evidence": "HR HRD’da birinchi belgingizni ko‘radi."
+     },
+     "quiz": [
+      {
+       "q": "1-smenada ishga soat nechada kelishingiz kerak?",
+       "o": [
+        [
+         "09:00",
+         0,
+         ""
+        ],
+        [
+         "09:10",
+         0,
+         ""
+        ],
+        [
+         "08:50",
+         1,
+         "Smenadan 10 daqiqa oldin — 08:50."
+        ],
+        [
+         "08:30",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "HRD’da ketishni belgilash esdan chiqsa nima bo‘ladi?",
+       "o": [
+        [
+         "Hech narsa",
+         0,
+         ""
+        ],
+        [
+         "Ish soati hisoblanmay qolishi mumkin — oylikka ta’sir qiladi",
+         1,
+         "Belgilanmagan vaqt ish vaqti hisoblanmaydi."
+        ],
+        [
+         "Avtomatik belgilanadi",
+         0,
+         ""
+        ],
+        [
+         "Ertasi kuni ikki marta belgilayman",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Ertaga dam olmoqchisiz. Smenani kim bilan almashtirasiz?",
+       "o": [
+        [
+         "Istalgan hamkasb bilan kelishaman",
+         0,
+         ""
+        ],
+        [
+         "Filial menejeri bilan kelishaman",
+         1,
+         "Smenani faqat filial menejeri bilan kelishib almashtirish mumkin."
+        ],
+        [
+         "Kassirga aytaman",
+         0,
+         ""
+        ],
+        [
+         "Hech kimga aytmayman",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Smena davomida nima kiyiladi?",
+       "o": [
+        [
+         "Istalgan kiyim",
+         0,
+         ""
+        ],
+        [
+         "INDIGA formasi va beydjik",
+         1,
+         "Forma va beydjik — ikkalasi ham majburiy."
+        ],
+        [
+         "Faqat beydjik",
+         0,
+         ""
+        ],
+        [
+         "Faqat forma",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Savdo zalida telefonda o‘ynash mumkinmi?",
+       "o": [
+        [
+         "Mijoz yo‘q paytda mumkin",
+         0,
+         ""
+        ],
+        [
+         "Yo‘q, mumkin emas",
+         1,
+         "Ichki tartib: zalda telefonda o‘ynash va video ko‘rish taqiqlangan."
+        ],
+        [
+         "Tushlikdan keyin mumkin",
+         0,
+         ""
+        ],
+        [
+         "Supervayzer ko‘rmasa mumkin",
+         0,
+         ""
+        ]
+       ]
+      }
+     ],
+     "assess": [
+      "1-smena — 08:50, 2-smena — 15:50 da kelish.",
+      "HRD’da kelish va ketishni belgilash.",
+      "Forma + beydjik; telefon zalda ishlatilmaydi."
+     ]
+    },
+    {
+     "id": "a1l6",
+     "title": "Ichki tartib, ish haqi va huquqlarim",
+     "min": 5,
+     "why": "Qoidalarni oldindan bilsangiz, bilmasdan jarimaga tushmaysiz. Huquqlaringizni bilsangiz — o‘zingizni himoya qila olasiz.",
+     "content": [
+      "## Ichki tartib qoidalari\n**Ichki tartib qoidalari.** Jiddiy qoidabuzarliklarda (o‘g‘irlik, maxfiy ma’lumotni oshkor qilish, mijoz xaridi hisobiga keshbekni o‘zlashtirish va boshqalar) mehnat shartnomasi birinchi martadayoq bekor qilinadi. Boshqa qoidabuzarliklarda jazo takrorlangan sari oshadi. Masalan, zalda telefonda o‘ynash: 1-marta — og‘zaki ogohlantirish, 2-marta — 100 000 so‘m, 3-marta — 200 000 so‘m. Tashqi ko‘rinish (formasiz, beydjiksiz, lak, soch turmagi, ozodalik): 1-marta — og‘zaki ogohlantirish, 2-marta — 50 000 so‘m, 3-marta — 100 000 so‘m.\n\n**Har qanday choradan oldin** sizdan yozma tushuntirish olinadi — bu sizning huquqingiz.\n\n## Ish haqi\n**Ish haqi qachon.** Avans — har oyning 20-sanasida, oylik — keyingi oyning 5-sanasida. Ish haqi qanday hisoblanganini HR menejeridan so‘rashga haqingiz bor."
+     ],
+     "situation": "Hamkasbingiz sizga «oyligingiz qancha?» deb so‘radi; begona odam esa «do‘kon kuniga qancha sotadi?» deb qiziqdi.",
+     "rightwrong": [
+      [
+       "Ish haqi va savdo hajmi — maxfiy ma’lumot, muloyimlik bilan aytmaydi.",
+       "Bilganini aytib beradi."
+      ]
+     ],
+     "task": {
+      "title": "Qoidalar bilan tanishuv",
+      "steps": [
+       "Ichki tartib qoidalari varag‘ini o‘qing.",
+       "Tushunmagan bandni HRdan so‘rang.",
+       "Imzo qo‘yib tanishing."
+      ],
+      "evidence": "Imzolangan varaq HRda saqlanadi."
+     },
+     "quiz": [
+      {
+       "q": "Avans qaysi sanada beriladi?",
+       "o": [
+        [
+         "5-sanada",
+         0,
+         ""
+        ],
+        [
+         "15-sanada",
+         0,
+         ""
+        ],
+        [
+         "20-sanada",
+         1,
+         "Avans — 20-sanada, oylik — keyingi oyning 5-sanasida."
+        ],
+        [
+         "30-sanada",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Qaysi qoidabuzarlikda shartnoma birinchi martadayoq bekor qilinadi?",
+       "o": [
+        [
+         "Bir marta kechikish",
+         0,
+         ""
+        ],
+        [
+         "Maxfiy ma’lumotni oshkor qilish",
+         1,
+         "Maxfiy ma’lumotni oshkor qilish — jiddiy qoidabuzarlik."
+        ],
+        [
+         "Beydjiksiz kelish",
+         0,
+         ""
+        ],
+        [
+         "Changni artmaslik",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Sizga chora ko‘rilishidan oldin nima qilinadi?",
+       "o": [
+        [
+         "Hech narsa",
+         0,
+         ""
+        ],
+        [
+         "Sizdan yozma tushuntirish olinadi",
+         1,
+         "Yozma tushuntirish berish — xodimning huquqi."
+        ],
+        [
+         "Darhol jarima yoziladi",
+         0,
+         ""
+        ],
+        [
+         "Faqat og‘zaki aytiladi",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Zalda telefonda o‘ynaganingiz ikkinchi marta qayd etildi. Qanday chora?",
+       "o": [
+        [
+         "Og‘zaki ogohlantirish",
+         0,
+         ""
+        ],
+        [
+         "100 000 so‘m jarima",
+         1,
+         "Ichki tartib qoidalariga ko‘ra 2-marta — 100 000 so‘m."
+        ],
+        [
+         "Shartnoma bekor qilinadi",
+         0,
+         ""
+        ],
+        [
+         "Hech narsa",
+         0,
+         ""
+        ]
+       ]
+      },
+      {
+       "q": "Begona odam do‘konning kunlik savdosini so‘radi. Nima deysiz?",
+       "o": [
+        [
+         "Bilganimni aytaman",
+         0,
+         ""
+        ],
+        [
+         "Bu ma’lumotni bera olmasligimni muloyim aytaman",
+         1,
+         "Savdo hajmi — maxfiy ma’lumot."
+        ],
+        [
+         "Taxminiy raqam aytaman",
+         0,
+         ""
+        ],
+        [
+         "Menejerning raqamini beraman",
+         0,
+         ""
+        ]
+       ]
+      }
+     ],
+     "assess": [
+      "Jiddiy qoidabuzarlik — shartnoma birinchi martadayoq bekor.",
+      "Avans — 20-sana, oylik — 5-sana.",
+      "Choradan oldin — yozma tushuntirish."
+     ]
+    }
+   ]
+  }
+ ]
+}
