@@ -65,6 +65,7 @@ const css=`
 .nw-c .tg{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.2);backdrop-filter:blur(4px)}
 .nw-c b{display:block;font-size:19px;line-height:1.25;margin:9px 0 5px}.nw-c p{margin:0;font-size:13.5px;line-height:1.5;opacity:.92}.nw-c em{display:block;font-style:normal;font-size:11.5px;opacity:.7;margin-top:8px}
 .nw-d{display:flex;gap:5px;justify-content:center;margin-bottom:10px}.nw-d i{width:6px;height:6px;border-radius:50%;background:#dcc5c6}.nw-d i:first-child{background:#7A0019;width:16px;border-radius:3px}
+.st-svgw{margin:12px -4px}.st-svg{overflow-x:auto;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1.5px #ead9d8;padding:12px 8px;-webkit-overflow-scrolling:touch}.st-svg svg{display:block}.st-svgh{font-size:12px;font-weight:700;color:#7A0019;margin:0 6px 6px;text-align:right}@media(min-width:900px){.st-svgh{display:none}}
 .st-nav{display:flex;gap:10px;margin-top:14px;position:sticky;bottom:8px;z-index:5}
 .st-nav button{flex:1;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
 .st-nav .st-p{background:#fff;color:var(--b);box-shadow:inset 0 0 0 1.5px #ead9d8;flex:0 0 30%}.st-nav .st-nn{background:var(--b);color:#fff;box-shadow:0 6px 18px rgba(122,0,25,.25)}.st-nav .st-nn:disabled{background:#c9a0a8;box-shadow:none}
@@ -92,6 +93,7 @@ function block(b,key,bi,live){
   let res='';if(done||!live){const cnt={};Object.keys(b.keys).forEach(k=>cnt[k]=0);Object.values(A).forEach(k=>cnt[k]++);const ord=Object.keys(cnt).sort((x,y)=>cnt[y]-cnt[x]);const top=b.keys[ord[0]],sec=b.keys[ord[1]];
    res=live?`<div class="st-syr"><small>SIZNING ISH USLUBINGIZ</small><h4>${E(top[0])}</h4><p>${E(top[1])}</p><p><b>Kuchli tomoningiz:</b> ${E(top[2])}</p><p><b>Yana kuchliroq bo‘lish uchun:</b> ${E(top[3])}</p>${ord.map(k=>`<div class="st-syb"><span>${E(b.keys[k][0])}</span><u><i style="width:${Math.round(cnt[k]/n*100)}%"></i></u>${cnt[k]}/${n}</div>`).join('')}${cnt[ord[1]]?`<p style="opacity:.85">Ikkinchi uslubingiz — ${E(sec[0])}.</p>`:''}</div><div class="st-syn">Bu baho emas va «yaxshi/yomon» degani emas — har bir uslub jamoaga kerak. Natijani HR bilan birga muhokama qilasiz.</div>`:`<div class="st-syn">Uslublar: ${Object.values(b.keys).map(k=>'<b>'+E(k[0])+'</b> — '+E(k[1])).join(' · ')}</div>`}
   return `<div class="st-sy">${b.items.map((q,qi)=>`<div class="st-syq"><b class="q">${qi+1}. ${E(q.q)}</b>${q.o.map((o,oi)=>`<button data-sty="${id}|${qi}|${o[1]}" class="${live&&A[qi]==o[1]?'sel':''}">${E(o[0])}${live?'':' <span style="color:#9a8f91">→ '+E(b.keys[o[1]][0])+'</span>'}</button>`).join('')}</div>`).join('')}${res}</div>`}
+ if(t=='svg')return `<div class="st-svgw">${b.hint?`<div class="st-svgh">${E(b.hint)}</div>`:''}<div class="st-svg"><div style="width:${b.w||760}px">${b.svg}</div></div></div>`;
  if(t=='quote')return `<div class="st-quote">${E(b.text)}<i>— ${E(b.who)}</i></div>`;
  if(t=='big')return `<div class="st-big"><b>${E(b.n)}</b><span>${E(b.label)}</span></div>`;
  if(t=='check'){const S=SS(),id=key+':'+bi,a=live?S.sq[id]:b.c,done=a!=null;
